@@ -1,37 +1,36 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>Dhaanvi Sri Bhavani Turns 1! • 1st Birthday Invitation</title>
-  <meta name="description" content="Join us to celebrate Dhaanvi Sri Bhavani's 1st Birthday on Sunday, December 27, 2026!" />
+  <title>Dhaanvi Sri Bhavani Turns 1! • 1st Birthday Celebration</title>
+  <meta name="description" content="Join us on Sunday, December 27, 2026 at 11:00 AM at LS Landmark, Malikipuram to celebrate Dhaanvi Sri Bhavani's 1st Birthday!" />
 
-  <!-- High-Priority Preload for Main Hero Portrait -->
+  <!-- Preload Hero Portrait -->
   <link rel="preload" as="image" href="050A8143.jpg" fetchpriority="high" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --bg-cream: #FFF9F5;
-      --bg-blush: #FFEFF4;
-      --bg-lavender: #F4EEFF;
-      --card-white: rgba(255, 255, 255, 0.88);
-      --primary-rose: #E85D88;
-      --primary-rose-dark: #C93B68;
-      --royal-gold: #D49A3A;
-      --royal-gold-light: #F6D88C;
-      --accent-plum: #4A2545;
-      --text-main: #3A2237;
-      --text-muted: #765872;
-      --shadow-3d: 0 22px 45px -12px rgba(98, 43, 78, 0.18), 0 8px 18px -6px rgba(212, 154, 58, 0.15);
-      --border-glass: 1.5px solid rgba(255, 255, 255, 0.9);
-      --radius-xl: 28px;
-      --radius-lg: 20px;
+      --bg-deep: #140824;
+      --bg-plum: #240E3D;
+      --bg-magenta: #3A124D;
+      --gold-primary: #FFD166;
+      --gold-bright: #FFF0B3;
+      --gold-amber: #F59E0B;
+      --pink-neon: #FF5DA2;
+      --pink-soft: #FF94C2;
+      --violet-glow: #9D4EDD;
+      --cyan-spark: #38BDF8;
+      --card-glass: rgba(34, 15, 58, 0.72);
+      --card-border: rgba(255, 209, 102, 0.35);
+      --text-white: #FFF9FD;
+      --text-soft: #E5D4F3;
+      --shadow-3d: 0 28px 60px -15px rgba(0, 0, 0, 0.75), 0 0 30px rgba(255, 93, 162, 0.22);
     }
 
     * {
@@ -47,57 +46,41 @@
 
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      color: var(--text-main);
+      color: var(--text-white);
       background:
-        radial-gradient(circle at 12% 10%, #FFE4EE 0%, transparent 42%),
-        radial-gradient(circle at 88% 18%, #EDE4FF 0%, transparent 45%),
-        radial-gradient(circle at 50% 60%, #FFF4E4 0%, transparent 55%),
-        var(--bg-cream);
+        radial-gradient(circle at 15% 12%, rgba(255, 93, 162, 0.28) 0%, transparent 42%),
+        radial-gradient(circle at 85% 20%, rgba(157, 78, 221, 0.34) 0%, transparent 48%),
+        radial-gradient(circle at 50% 65%, rgba(245, 158, 11, 0.16) 0%, transparent 55%),
+        linear-gradient(170deg, #10051D 0%, #1F0B36 48%, #130722 100%);
       min-height: 100vh;
       overflow-x: hidden;
       line-height: 1.6;
     }
 
-    /* Ambient Floating Bokeh & Sparkles */
-    .ambient-bg {
+    /* Animated Confetti & Starfield Canvas */
+    #celebrationCanvas {
       position: fixed;
       inset: 0;
+      width: 100%;
+      height: 100%;
       pointer-events: none;
       z-index: 0;
-      overflow: hidden;
     }
 
-    .orb {
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(40px);
-      opacity: 0.45;
-      animation: floatOrb 12s ease-in-out infinite alternate;
-    }
-
-    .orb-1 { width: 260px; height: 260px; background: #FFC2D6; top: -60px; left: -60px; }
-    .orb-2 { width: 300px; height: 300px; background: #D8C7FF; top: 35%; right: -90px; animation-delay: -4s; }
-    .orb-3 { width: 240px; height: 240px; background: #FFE2B0; bottom: -50px; left: 15%; animation-delay: -8s; }
-
-    @keyframes floatOrb {
-      0% { transform: translate3d(0, 0, 0) scale(1); }
-      100% { transform: translate3d(25px, -30px, 0) scale(1.08); }
-    }
-
-    /* Top Sticky Glass Header */
+    /* Sticky Top Glass Bar */
     .top-bar {
       position: sticky;
       top: 0;
       z-index: 50;
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      background: rgba(255, 249, 245, 0.78);
-      border-bottom: 1px solid rgba(232, 93, 136, 0.14);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(18, 7, 32, 0.78);
+      border-bottom: 1px solid rgba(255, 209, 102, 0.22);
       padding: 12px 16px;
     }
 
     .top-bar-inner {
-      max-width: 1060px;
+      max-width: 1100px;
       margin: 0 auto;
       display: flex;
       align-items: center;
@@ -105,35 +88,35 @@
       gap: 10px;
     }
 
-    .brand-pill {
+    .brand-badge {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       font-family: 'Fredoka', sans-serif;
       font-weight: 600;
-      font-size: 0.98rem;
-      color: var(--accent-plum);
-      background: #fff;
+      font-size: 0.96rem;
+      color: var(--gold-bright);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 209, 102, 0.35);
       padding: 7px 14px;
       border-radius: 999px;
-      box-shadow: 0 4px 12px rgba(74, 37, 69, 0.08);
-      border: 1px solid rgba(212, 154, 58, 0.25);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
     }
 
     .music-btn {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      border: none;
+      border: 1px solid rgba(255, 240, 179, 0.5);
       cursor: pointer;
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-weight: 700;
-      font-size: 0.85rem;
-      color: #fff;
-      background: linear-gradient(135deg, var(--primary-rose), #F07B9E);
+      font-size: 0.84rem;
+      color: #1A092B;
+      background: linear-gradient(135deg, #FFD166, #FF85B3);
       padding: 9px 16px;
       border-radius: 999px;
-      box-shadow: 0 6px 16px rgba(232, 93, 136, 0.35);
+      box-shadow: 0 0 20px rgba(255, 133, 179, 0.45);
       transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
@@ -151,38 +134,37 @@
     .eq-bars span {
       width: 3px;
       height: 4px;
-      background: #fff;
+      background: #1A092B;
       border-radius: 2px;
-      transition: height 0.2s ease;
     }
 
-    .music-btn.playing .eq-bars span:nth-child(1) { animation: eq 0.6s ease-in-out infinite alternate; }
-    .music-btn.playing .eq-bars span:nth-child(2) { animation: eq 0.45s ease-in-out infinite alternate 0.15s; }
-    .music-btn.playing .eq-bars span:nth-child(3) { animation: eq 0.7s ease-in-out infinite alternate 0.3s; }
+    .music-btn.playing .eq-bars span:nth-child(1) { animation: eq 0.55s ease-in-out infinite alternate; }
+    .music-btn.playing .eq-bars span:nth-child(2) { animation: eq 0.4s ease-in-out infinite alternate 0.15s; }
+    .music-btn.playing .eq-bars span:nth-child(3) { animation: eq 0.65s ease-in-out infinite alternate 0.3s; }
 
     @keyframes eq {
       0% { height: 4px; }
       100% { height: 12px; }
     }
 
-    /* Floating Audio Unlock Toast for Mobile Browsers */
+    /* Floating Autoplay Unlock Pill */
     .audio-toast {
       position: fixed;
       bottom: 18px;
       left: 50%;
-      transform: translateX(-50%) translateY(0);
+      transform: translateX(-50%);
       z-index: 60;
-      background: linear-gradient(135deg, var(--accent-plum), #6C3463);
+      background: linear-gradient(135deg, #FF5DA2, #9D4EDD);
       color: #fff;
-      padding: 10px 18px;
+      padding: 11px 20px;
       border-radius: 999px;
-      font-size: 0.84rem;
-      font-weight: 600;
+      font-size: 0.85rem;
+      font-weight: 700;
       display: flex;
       align-items: center;
       gap: 8px;
-      box-shadow: 0 12px 28px rgba(74, 37, 69, 0.35);
-      border: 1px solid rgba(246, 216, 140, 0.4);
+      box-shadow: 0 12px 30px rgba(255, 93, 162, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.45);
       cursor: pointer;
       white-space: nowrap;
       transition: opacity 0.35s ease, transform 0.35s ease;
@@ -191,27 +173,27 @@
     .audio-toast.hidden {
       opacity: 0;
       pointer-events: none;
-      transform: translateX(-50%) translateY(20px);
+      transform: translateX(-50%) translateY(24px);
     }
 
     /* Main Container */
     .container {
       position: relative;
       z-index: 1;
-      max-width: 1060px;
+      max-width: 1100px;
       margin: 0 auto;
-      padding: 20px 16px 72px;
+      padding: 18px 16px 80px;
     }
 
-    /* 3D Interactive Card Base */
+    /* 3D Tilt Wrapper */
     .card-3d-wrap {
-      perspective: 1100px;
+      perspective: 1200px;
     }
 
     .card-3d {
       position: relative;
       transform-style: preserve-3d;
-      transition: transform 0.18s ease-out, box-shadow 0.25s ease;
+      transition: transform 0.16s ease-out, box-shadow 0.25s ease;
       will-change: transform;
     }
 
@@ -220,10 +202,10 @@
       inset: 0;
       border-radius: inherit;
       pointer-events: none;
-      background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 255, 255, 0.38), transparent 60%);
+      background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 240, 179, 0.32), transparent 62%);
       opacity: 0;
       transition: opacity 0.25s ease;
-      z-index: 4;
+      z-index: 5;
     }
 
     .card-3d:hover .glare,
@@ -237,14 +219,14 @@
       grid-template-columns: 1fr;
       gap: 28px;
       align-items: center;
-      padding: 16px 0 32px;
+      padding: 12px 0 36px;
     }
 
-    @media (min-width: 840px) {
+    @media (min-width: 860px) {
       .hero {
         grid-template-columns: 1.05fr 0.95fr;
-        padding: 32px 0 44px;
-        gap: 40px;
+        padding: 28px 0 48px;
+        gap: 44px;
       }
     }
 
@@ -252,198 +234,242 @@
       text-align: center;
     }
 
-    @media (min-width: 840px) {
+    @media (min-width: 860px) {
       .hero-copy {
         text-align: left;
       }
     }
 
-    .date-ribbon {
+    .royal-pill {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 8px 16px;
+      padding: 8px 18px;
       border-radius: 999px;
-      background: linear-gradient(135deg, #FFF5DF, #FFE8F0);
-      border: 1px solid rgba(212, 154, 58, 0.38);
-      color: var(--primary-rose-dark);
+      background: linear-gradient(135deg, rgba(255, 209, 102, 0.18), rgba(255, 93, 162, 0.22));
+      border: 1px solid rgba(255, 209, 102, 0.5);
+      color: var(--gold-bright);
       font-weight: 700;
-      font-size: 0.86rem;
-      letter-spacing: 0.03em;
-      box-shadow: 0 6px 16px rgba(212, 154, 58, 0.12);
-      margin-bottom: 14px;
+      font-size: 0.85rem;
+      letter-spacing: 0.04em;
+      box-shadow: 0 0 24px rgba(255, 209, 102, 0.2);
+      margin-bottom: 16px;
     }
 
     .hero-title {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(2.35rem, 7.5vw, 3.8rem);
-      line-height: 1.12;
-      color: var(--accent-plum);
-      margin-bottom: 10px;
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(2.1rem, 7.2vw, 3.6rem);
+      line-height: 1.15;
+      color: #FFFFFF;
+      text-shadow: 0 6px 24px rgba(255, 93, 162, 0.35);
+      margin-bottom: 14px;
     }
 
     .hero-title span {
       display: block;
-      background: linear-gradient(135deg, var(--primary-rose), var(--royal-gold));
+      background: linear-gradient(135deg, #FFF0B3 0%, #FFD166 45%, #FF7EB6 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
     .hero-subtitle {
-      font-size: clamp(1rem, 3.6vw, 1.14rem);
-      color: var(--text-muted);
-      max-width: 500px;
+      font-size: clamp(0.98rem, 3.5vw, 1.12rem);
+      color: var(--text-soft);
+      max-width: 510px;
       margin: 0 auto 22px;
     }
 
-    @media (min-width: 840px) {
+    @media (min-width: 860px) {
       .hero-subtitle {
         margin: 0 0 24px;
       }
     }
 
-    .hero-badges {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
+    .hero-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
       gap: 10px;
-      margin-bottom: 12px;
+      max-width: 480px;
+      margin: 0 auto 20px;
     }
 
-    @media (min-width: 840px) {
-      .hero-badges {
+    @media (min-width: 860px) {
+      .hero-meta-grid {
+        margin: 0 0 22px;
+      }
+    }
+
+    .meta-chip {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 209, 102, 0.3);
+      backdrop-filter: blur(10px);
+      padding: 11px 14px;
+      border-radius: 16px;
+      text-align: left;
+    }
+
+    .meta-chip small {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-primary);
+      font-weight: 700;
+    }
+
+    .meta-chip strong {
+      font-size: 0.94rem;
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    @media (min-width: 860px) {
+      .hero-cta-row {
         justify-content: flex-start;
       }
     }
 
-    .info-chip {
-      background: var(--card-white);
-      border: var(--border-glass);
-      padding: 10px 16px;
-      border-radius: 16px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--accent-plum);
-      box-shadow: 0 8px 20px rgba(74, 37, 69, 0.07);
+    .btn-maps {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
+      gap: 9px;
+      text-decoration: none;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #1A0829;
+      background: linear-gradient(135deg, #FFE28A, #FFB703);
+      padding: 13px 22px;
+      border-radius: 999px;
+      box-shadow: 0 10px 26px rgba(255, 183, 3, 0.42);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-maps:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(255, 183, 3, 0.55);
+    }
+
+    .btn-gallery-jump {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       gap: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: #fff;
+      background: rgba(255, 93, 162, 0.2);
+      border: 1.5px solid rgba(255, 93, 162, 0.65);
+      padding: 12px 20px;
+      border-radius: 999px;
+      transition: background 0.2s ease;
     }
 
-    /* 3D Hero Portrait Frame */
-    .hero-frame-card {
-      background: linear-gradient(145deg, #FFFFFF, #FFF2F7);
-      border: 2px solid #FFFFFF;
-      border-radius: var(--radius-xl);
-      padding: 14px;
-      box-shadow: var(--shadow-3d);
-      max-width: 430px;
-      margin: 0 auto;
-      width: 100%;
+    .btn-gallery-jump:hover {
+      background: rgba(255, 93, 162, 0.34);
     }
 
-    .hero-photo-stage {
+    /* 3D Royal Hero Frame (Fixed Single Portrait: 050A8143.jpg) */
+    .hero-royal-frame {
       position: relative;
-      border-radius: 20px;
+      max-width: 430px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 14px;
+      border-radius: 30px;
+      background: linear-gradient(145deg, rgba(255, 209, 102, 0.45), rgba(255, 93, 162, 0.35), rgba(157, 78, 221, 0.45));
+      box-shadow: var(--shadow-3d);
+    }
+
+    .hero-royal-inner {
+      position: relative;
+      border-radius: 22px;
       overflow: hidden;
       aspect-ratio: 4 / 5;
-      background: linear-gradient(110deg, #f7e6ee 8%, #fff4f8 18%, #f7e6ee 33%);
-      background-size: 200% 100%;
-      animation: shimmer 1.4s linear infinite;
+      background: #230E3B;
+      border: 2px solid rgba(255, 240, 179, 0.65);
     }
 
-    @keyframes shimmer {
-      to { background-position-x: -200%; }
-    }
-
-    .hero-photo-stage img {
+    .hero-royal-inner img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
-      transition: opacity 0.35s ease, transform 0.45s ease;
     }
 
-    .hero-floating-tag {
+    .hero-royal-inner::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(16, 5, 29, 0.85) 0%, rgba(16, 5, 29, 0.1) 42%, transparent 100%);
+      pointer-events: none;
+    }
+
+    .hero-floating-crest {
       position: absolute;
       bottom: 14px;
       left: 14px;
       right: 14px;
-      background: rgba(255, 255, 255, 0.9);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      padding: 10px 14px;
-      border-radius: 16px;
+      z-index: 3;
+      background: rgba(24, 10, 42, 0.82);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 209, 102, 0.48);
+      border-radius: 18px;
+      padding: 12px 15px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      box-shadow: 0 10px 24px rgba(58, 34, 55, 0.16);
-      transform: translateZ(28px);
-      z-index: 3;
+      gap: 10px;
+      transform: translateZ(34px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
     }
 
-    .hero-floating-tag strong {
+    .hero-floating-crest strong {
       font-family: 'Fredoka', sans-serif;
-      font-size: 1rem;
-      color: var(--accent-plum);
+      font-size: 1.05rem;
+      color: var(--gold-bright);
       display: block;
     }
 
-    .hero-floating-tag small {
+    .hero-floating-crest small {
       font-size: 0.78rem;
-      color: var(--primary-rose-dark);
+      color: var(--pink-soft);
       font-weight: 600;
     }
 
-    .crown-badge {
-      width: 38px;
-      height: 38px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #F8D47C, #E85D88);
-      color: #fff;
+    .one-medallion {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #FFD166, #FF5DA2);
+      color: #1A0829;
+      font-family: 'Cinzel Decorative', serif;
+      font-weight: 900;
+      font-size: 1.15rem;
       display: grid;
       place-items: center;
-      font-size: 1.15rem;
       flex-shrink: 0;
-    }
-
-    .portrait-switcher {
-      display: flex;
-      justify-content: center;
-      gap: 8px;
-      margin-top: 12px;
-      flex-wrap: wrap;
-    }
-
-    .switch-pill {
-      border: 1.5px solid rgba(232, 93, 136, 0.25);
-      background: #fff;
-      color: var(--text-muted);
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 0.8rem;
-      font-weight: 700;
-      padding: 7px 13px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .switch-pill.active,
-    .switch-pill:hover {
-      background: linear-gradient(135deg, var(--primary-rose), #F27DA2);
-      color: #fff;
-      border-color: transparent;
-      box-shadow: 0 6px 14px rgba(232, 93, 136, 0.28);
+      box-shadow: 0 0 18px rgba(255, 209, 102, 0.65);
     }
 
     /* Section Headings */
     .section {
-      margin-top: 44px;
+      margin-top: 52px;
     }
 
     .section-header {
       text-align: center;
-      margin-bottom: 24px;
+      margin-bottom: 26px;
     }
 
     .section-kicker {
@@ -451,23 +477,24 @@
       font-size: 0.78rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--royal-gold);
-      margin-bottom: 4px;
+      letter-spacing: 0.14em;
+      color: var(--gold-primary);
+      margin-bottom: 6px;
     }
 
     .section-title {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.65rem, 5.5vw, 2.3rem);
-      color: var(--accent-plum);
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(1.55rem, 5.5vw, 2.3rem);
+      color: #FFFFFF;
+      text-shadow: 0 4px 18px rgba(255, 93, 162, 0.3);
     }
 
-    /* 3D Countdown Grid */
+    /* 3D Glowing Countdown Cards */
     .countdown-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 10px;
-      max-width: 640px;
+      max-width: 660px;
       margin: 0 auto;
     }
 
@@ -478,154 +505,341 @@
     }
 
     .count-card {
-      background: linear-gradient(160deg, #FFFFFF, #FFF0F6);
-      border: var(--border-glass);
-      border-radius: 20px;
-      padding: 16px 8px;
+      background: linear-gradient(160deg, rgba(46, 20, 77, 0.88), rgba(24, 9, 43, 0.92));
+      border: 1.5px solid rgba(255, 209, 102, 0.38);
+      border-radius: 22px;
+      padding: 18px 8px;
       text-align: center;
-      box-shadow: var(--shadow-3d);
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45), inset 0 0 20px rgba(255, 93, 162, 0.12);
     }
 
     .count-num {
       font-family: 'Fredoka', sans-serif;
-      font-size: clamp(1.6rem, 6vw, 2.5rem);
+      font-size: clamp(1.65rem, 6.2vw, 2.6rem);
       font-weight: 700;
-      background: linear-gradient(135deg, var(--primary-rose), var(--accent-plum));
+      background: linear-gradient(135deg, #FFF0B3, #FFD166, #FF7EB6);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       line-height: 1.1;
-      transform: translateZ(20px);
+      transform: translateZ(24px);
     }
 
     .count-label {
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-muted);
-      margin-top: 4px;
+      letter-spacing: 0.09em;
+      color: var(--text-soft);
+      margin-top: 5px;
     }
 
-    /* 3D Photo Gallery Grid */
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-    }
-
-    @media (min-width: 720px) {
-      .gallery-grid {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 20px;
-      }
-    }
-
-    .photo-card {
-      background: #fff;
-      border-radius: 22px;
-      padding: 9px;
-      border: 1.5px solid rgba(255, 255, 255, 0.95);
-      box-shadow: 0 14px 30px -10px rgba(74, 37, 69, 0.16);
-      cursor: pointer;
-    }
-
-    .photo-thumb {
+    /* Interactive 3D Coverflow Carousel + Editorial Memory Showcase */
+    .carousel-shell {
       position: relative;
-      border-radius: 15px;
-      overflow: hidden;
-      aspect-ratio: 4 / 5;
-      background: linear-gradient(110deg, #f7e6ee 8%, #fff4f8 18%, #f7e6ee 33%);
-      background-size: 200% 100%;
-      animation: shimmer 1.4s linear infinite;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 10px 0 18px;
+      user-select: none;
+      touch-action: pan-y;
     }
 
-    .photo-thumb img {
+    .coverflow-stage {
+      position: relative;
+      height: clamp(350px, 68vw, 470px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      perspective: 1300px;
+      overflow: visible;
+    }
+
+    .cf-slide {
+      position: absolute;
+      width: clamp(235px, 60vw, 325px);
+      aspect-ratio: 4 / 5;
+      border-radius: 24px;
+      padding: 10px;
+      background: linear-gradient(145deg, rgba(255, 209, 102, 0.55), rgba(255, 93, 162, 0.4));
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.65);
+      transition: transform 0.48s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.48s ease, filter 0.48s ease;
+      cursor: pointer;
+      will-change: transform, opacity;
+    }
+
+    .cf-slide-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 17px;
+      overflow: hidden;
+      background: #1E0B33;
+      border: 1.5px solid rgba(255, 240, 179, 0.55);
+    }
+
+    .cf-slide-inner img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
-      transition: transform 0.45s ease;
     }
 
-    .photo-card:hover .photo-thumb img {
-      transform: scale(1.05);
+    .cf-slide-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 28px 14px 12px;
+      background: linear-gradient(to top, rgba(16, 5, 29, 0.92), transparent);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 8px;
     }
 
-    .photo-caption {
-      padding: 10px 6px 4px;
+    .cf-slide-caption strong {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1rem;
+      color: var(--gold-bright);
+      display: block;
+    }
+
+    .cf-slide-caption span {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--pink-soft);
+      background: rgba(255, 93, 162, 0.25);
+      border: 1px solid rgba(255, 93, 162, 0.45);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .carousel-controls {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 6px;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 14px;
     }
 
-    .photo-caption span {
-      font-size: 0.82rem;
+    .cf-nav-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255, 209, 102, 0.5);
+      background: rgba(34, 15, 58, 0.85);
+      color: var(--gold-bright);
+      font-size: 1.2rem;
       font-weight: 700;
-      color: var(--accent-plum);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+      transition: transform 0.2s ease, background 0.2s ease;
     }
 
-    .photo-caption small {
-      font-size: 0.72rem;
-      color: var(--primary-rose);
-      font-weight: 700;
+    .cf-nav-btn:hover {
+      background: rgba(255, 93, 162, 0.35);
+      transform: scale(1.06);
     }
 
-    /* 3D Celebration Schedule Cards */
-    .schedule-grid {
+    .cf-dots {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .cf-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      border: none;
+      background: rgba(255, 255, 255, 0.28);
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .cf-dot.active {
+      width: 26px;
+      background: linear-gradient(135deg, #FFD166, #FF5DA2);
+    }
+
+    /* Thumbnail Strip for Instant Jump */
+    .thumb-strip {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .thumb-item {
+      width: 54px;
+      height: 66px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 2px solid transparent;
+      opacity: 0.55;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      background: #230E3B;
+    }
+
+    .thumb-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .thumb-item.active {
+      opacity: 1;
+      border-color: var(--gold-primary);
+      transform: translateY(-4px) scale(1.06);
+      box-shadow: 0 8px 18px rgba(255, 209, 102, 0.4);
+    }
+
+    /* Venue & Celebration Details Card */
+    .venue-showcase {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 16px;
+      gap: 18px;
     }
 
-    @media (min-width: 720px) {
-      .schedule-grid {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 20px;
+    @media (min-width: 780px) {
+      .venue-showcase {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 22px;
       }
     }
 
-    .event-card {
-      background: linear-gradient(155deg, rgba(255, 255, 255, 0.94), rgba(255, 242, 248, 0.9));
-      border: var(--border-glass);
-      border-radius: 24px;
-      padding: 22px 20px;
+    .venue-card {
+      background: linear-gradient(155deg, rgba(44, 18, 74, 0.9), rgba(22, 9, 39, 0.94));
+      border: 1.5px solid rgba(255, 209, 102, 0.42);
+      border-radius: 26px;
+      padding: 26px 22px;
       box-shadow: var(--shadow-3d);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
     }
 
-    .event-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 16px;
-      background: linear-gradient(135deg, #FFE2EC, #FFF1D6);
+    .venue-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .venue-pin {
+      width: 54px;
+      height: 54px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #FFD166, #FF5DA2);
+      color: #1A0829;
       display: grid;
       place-items: center;
-      font-size: 1.45rem;
-      margin-bottom: 14px;
-      box-shadow: 0 8px 16px rgba(232, 93, 136, 0.14);
-      transform: translateZ(22px);
+      font-size: 1.6rem;
+      flex-shrink: 0;
+      box-shadow: 0 10px 24px rgba(255, 93, 162, 0.38);
+      transform: translateZ(26px);
     }
 
-    .event-card h3 {
+    .venue-header h3 {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 1.35rem;
+      color: var(--gold-bright);
+      line-height: 1.25;
+    }
+
+    .venue-header p {
+      color: var(--pink-soft);
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+
+    .venue-specs {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 500px) {
+      .venue-specs {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .spec-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      padding: 13px 15px;
+    }
+
+    .spec-box small {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-primary);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .spec-box strong {
+      font-size: 0.96rem;
+      color: #fff;
+    }
+
+    .highlights-stack {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .mini-event-card {
+      background: linear-gradient(155deg, rgba(44, 18, 74, 0.85), rgba(22, 9, 39, 0.9));
+      border: 1.5px solid rgba(255, 93, 162, 0.32);
+      border-radius: 22px;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .mini-event-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: rgba(255, 209, 102, 0.16);
+      border: 1px solid rgba(255, 209, 102, 0.35);
+      display: grid;
+      place-items: center;
+      font-size: 1.4rem;
+      flex-shrink: 0;
+    }
+
+    .mini-event-card h4 {
       font-family: 'Fredoka', sans-serif;
-      font-size: 1.18rem;
-      color: var(--accent-plum);
-      margin-bottom: 6px;
+      font-size: 1.08rem;
+      color: var(--gold-bright);
+      margin-bottom: 2px;
     }
 
-    .event-card p {
-      font-size: 0.92rem;
-      color: var(--text-muted);
+    .mini-event-card p {
+      font-size: 0.88rem;
+      color: var(--text-soft);
     }
 
-    /* Lightbox Modal */
+    /* Fullscreen Lightbox */
     .lightbox {
       position: fixed;
       inset: 0;
       z-index: 100;
-      background: rgba(34, 16, 32, 0.92);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
+      background: rgba(12, 4, 22, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       display: none;
       align-items: center;
       justify-content: center;
@@ -637,14 +851,13 @@
     }
 
     .lightbox-inner {
-      position: relative;
       max-width: 520px;
       width: 100%;
-      background: #fff;
+      background: #230E3B;
+      border: 1.5px solid rgba(255, 209, 102, 0.45);
       border-radius: 24px;
       padding: 12px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
-      text-align: center;
+      box-shadow: 0 28px 65px rgba(0, 0, 0, 0.75);
     }
 
     .lightbox-inner img {
@@ -652,7 +865,7 @@
       max-height: 72vh;
       object-fit: contain;
       border-radius: 16px;
-      background: #fdf6f9;
+      background: #140824;
       display: block;
     }
 
@@ -666,7 +879,7 @@
 
     .lightbox-bar strong {
       font-family: 'Fredoka', sans-serif;
-      color: var(--accent-plum);
+      color: var(--gold-bright);
       font-size: 1rem;
     }
 
@@ -676,45 +889,41 @@
     }
 
     .lb-btn {
-      border: none;
-      background: var(--bg-blush);
-      color: var(--accent-plum);
+      border: 1px solid rgba(255, 209, 102, 0.35);
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
       font-weight: 700;
-      padding: 8px 14px;
+      padding: 8px 13px;
       border-radius: 12px;
       cursor: pointer;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
     }
 
     /* Footer */
     footer {
       text-align: center;
-      margin-top: 52px;
+      margin-top: 56px;
       padding-top: 24px;
-      border-top: 1px dashed rgba(212, 154, 58, 0.35);
-      color: var(--text-muted);
+      border-top: 1px dashed rgba(255, 209, 102, 0.3);
+      color: var(--text-soft);
       font-size: 0.9rem;
     }
 
     footer strong {
-      color: var(--primary-rose-dark);
+      color: var(--gold-primary);
       font-family: 'Fredoka', sans-serif;
     }
   </style>
 </head>
 <body>
 
-  <!-- Ambient Floating Orbs -->
-  <div class="ambient-bg" aria-hidden="true">
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
-  </div>
+  <!-- Animated Sparkles & Confetti Canvas -->
+  <canvas id="celebrationCanvas" aria-hidden="true"></canvas>
 
-  <!-- Top Navigation & Audio Toggle -->
+  <!-- Sticky Top Bar -->
   <header class="top-bar">
     <div class="top-bar-inner">
-      <div class="brand-pill">👑 Dhaanvi • 1st Birthday</div>
+      <div class="brand-badge">👑 Dhaanvi • 1st Birthday</div>
       <button id="musicToggle" class="music-btn" type="button" aria-label="Toggle birthday music">
         <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
         <span id="musicLabel">Play Music</span>
@@ -722,54 +931,76 @@
     </div>
   </header>
 
-  <!-- Floating Autoplay Prompt (shown only if mobile browser blocks initial unmuted audio) -->
+  <!-- Floating Autoplay Unlock Prompt -->
   <div id="audioToast" class="audio-toast hidden" role="button" tabindex="0">
     🎵 Tap anywhere to start birthday music
   </div>
 
   <main class="container">
-    <!-- Hero Section: Dhaanvi Turns 1 -->
+    <!-- Hero Section -->
     <section class="hero">
       <div class="hero-copy">
-        <div class="date-ribbon">✨ Dhaanvi Turns 1 • Dec 27, 2026</div>
+        <div class="royal-pill">✨ Dhaanvi Turns 1 • Dec 27, 2026</div>
         <h1 class="hero-title">
-          Celebrate With
+          Royal 1st Birthday
           <span>Dhaanvi Sri Bhavani</span>
         </h1>
         <p class="hero-subtitle">
           One magical year of giggles, tiny footsteps, and endless blessings! Join our family as we celebrate our little princess turning ONE.
         </p>
-        <div class="hero-badges">
-          <div class="info-chip">📅 Sunday, Dec 27, 2026</div>
-          <div class="info-chip">🎂 1st Birthday Milestone</div>
+
+        <div class="hero-meta-grid">
+          <div class="meta-chip">
+            <small>📅 Date</small>
+            <strong>Sun, Dec 27, 2026</strong>
+          </div>
+          <div class="meta-chip">
+            <small>⏰ Party Time</small>
+            <strong>11:00 AM Onwards</strong>
+          </div>
+          <div class="meta-chip">
+            <small>🏛️ Venue</small>
+            <strong>LS Landmark</strong>
+          </div>
+          <div class="meta-chip">
+            <small>📍 Location</small>
+            <strong>Malikipuram</strong>
+          </div>
+        </div>
+
+        <div class="hero-cta-row">
+          <a
+            class="btn-maps"
+            href="https://www.google.com/maps/dir/17.498112,78.3122432/LS+LANDMARK,+6-159,+Malikipuram,+Andhra+Pradesh+533253/@17.1580109,77.4277299,7z/data=!3m1!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x3a37df19d6ce02fd:0xc5c3268916fd5015!2m2!1d81.8037749!2d16.4104269?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            📍 Open in Google Maps
+          </a>
+          <a class="btn-gallery-jump" href="#memories">
+            📸 View Photo Showcase
+          </a>
         </div>
       </div>
 
-      <!-- 3D Hero Portrait Card -->
+      <!-- 3D Hero Portrait Frame (050A8143.jpg) -->
       <div class="card-3d-wrap">
-        <div class="hero-frame-card card-3d" data-tilt>
+        <div class="hero-royal-frame card-3d" data-tilt>
           <div class="glare"></div>
-          <div class="hero-photo-stage">
+          <div class="hero-royal-inner">
             <img
-              id="heroPhoto"
               src="050A8143.jpg"
               alt="Dhaanvi Sri Bhavani 1st Birthday Portrait"
               fetchpriority="high"
               decoding="async"
             />
-            <div class="hero-floating-tag">
+            <div class="hero-floating-crest">
               <div>
                 <strong>Dhaanvi Turns 1</strong>
-                <small>Sunday • December 27, 2026</small>
+                <small>Sunday, Dec 27, 2026 • 11:00 AM</small>
               </div>
-              <div class="crown-badge">🎀</div>
+              <div class="one-medallion">1</div>
             </div>
-          </div>
-
-          <div class="portrait-switcher" role="group" aria-label="Switch hero portrait">
-            <button class="switch-pill active" type="button" data-photo="050A8143.jpg">👑 Birthday Star</button>
-            <button class="switch-pill" type="button" data-photo="050A7642.jpg">🌸 Princess Look</button>
-            <button class="switch-pill" type="button" data-photo="050A7684.jpg">🪔 Festive Look</button>
           </div>
         </div>
       </div>
@@ -779,7 +1010,7 @@
     <section class="section" aria-label="Countdown to Dhaanvi's 1st Birthday">
       <div class="section-header">
         <span class="section-kicker">Counting Down The Moments</span>
-        <h2 class="section-title">Until The Big Day</h2>
+        <h2 class="section-title">Until The Celebration</h2>
       </div>
 
       <div class="countdown-grid">
@@ -814,57 +1045,121 @@
       </div>
     </section>
 
-    <!-- 3D Photo Gallery Section -->
-    <section class="section" aria-label="Dhaanvi's Photo Gallery">
+    <!-- Interactive 3D Coverflow Photo Showcase -->
+    <section id="memories" class="section" aria-label="Dhaanvi's Photo Showcase">
       <div class="section-header">
-        <span class="section-kicker">Precious First Year Memories</span>
-        <h2 class="section-title">Little Moments of Joy</h2>
+        <span class="section-kicker">Swipe or Tap Cards to Explore</span>
+        <h2 class="section-title">Precious Moments</h2>
       </div>
 
-      <div id="galleryGrid" class="gallery-grid"></div>
+      <div class="carousel-shell" id="carouselShell">
+        <div class="coverflow-stage" id="coverflowStage"></div>
+
+        <div class="carousel-controls">
+          <button id="cfPrev" class="cf-nav-btn" type="button" aria-label="Previous photo">‹</button>
+          <div id="cfDots" class="cf-dots"></div>
+          <button id="cfNext" class="cf-nav-btn" type="button" aria-label="Next photo">›</button>
+        </div>
+
+        <div id="thumbStrip" class="thumb-strip"></div>
+      </div>
     </section>
 
-    <!-- Celebration Highlights Section -->
-    <section class="section" aria-label="Celebration Highlights">
+    <!-- Venue & Event Details Section -->
+    <section class="section" aria-label="Venue and Event Details">
       <div class="section-header">
-        <span class="section-kicker">Save The Date</span>
-        <h2 class="section-title">Celebration Details</h2>
+        <span class="section-kicker">Where & When</span>
+        <h2 class="section-title">Venue & Schedule</h2>
       </div>
 
-      <div class="schedule-grid">
+      <div class="venue-showcase">
         <div class="card-3d-wrap">
-          <div class="event-card card-3d" data-tilt>
+          <div class="venue-card card-3d" data-tilt>
             <div class="glare"></div>
-            <div class="event-icon">🗓️</div>
-            <h3>Sunday, Dec 27, 2026</h3>
-            <p>Mark your calendars for a joyful celebration filled with laughter, music, and warm family blessings.</p>
+            <div class="venue-header">
+              <div class="venue-pin">🏛️</div>
+              <div>
+                <h3>LS Landmark</h3>
+                <p>Malikipuram, Andhra Pradesh 533253</p>
+              </div>
+            </div>
+
+            <div class="venue-specs">
+              <div class="spec-box">
+                <small>📅 Day & Date</small>
+                <strong>Sunday, Dec 27, 2026</strong>
+              </div>
+              <div class="spec-box">
+                <small>⏰ Party Time</small>
+                <strong>11:00 AM Onwards</strong>
+              </div>
+              <div class="spec-box">
+                <small>📍 Venue Name</small>
+                <strong>LS Landmark</strong>
+              </div>
+              <div class="spec-box">
+                <small>🗺️ Area</small>
+                <strong>Malikipuram</strong>
+              </div>
+            </div>
+
+            <div>
+              <a
+                class="btn-maps"
+                style="width: 100%;"
+                href="https://www.google.com/maps/dir/17.498112,78.3122432/LS+LANDMARK,+6-159,+Malikipuram,+Andhra+Pradesh+533253/@17.1580109,77.4277299,7z/data=!3m1!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x3a37df19d6ce02fd:0xc5c3268916fd5015!2m2!1d81.8037749!2d16.4104269?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                🧭 Get Directions on Google Maps
+              </a>
+            </div>
           </div>
         </div>
-        <div class="card-3d-wrap">
-          <div class="event-card card-3d" data-tilt>
-            <div class="glare"></div>
-            <div class="event-icon">🎂</div>
-            <h3>Cake Cutting & Blessings</h3>
-            <p>Join us as Dhaanvi blows out her very first birthday candle surrounded by loved ones.</p>
+
+        <div class="highlights-stack">
+          <div class="card-3d-wrap">
+            <div class="mini-event-card card-3d" data-tilt>
+              <div class="glare"></div>
+              <div class="mini-event-icon">✨</div>
+              <div>
+                <h4>11:00 AM • Welcome & Blessings</h4>
+                <p>Arrive and shower little Dhaanvi Sri Bhavani with your warm wishes.</p>
+              </div>
+            </div>
           </div>
-        </div>
-        <div class="card-3d-wrap">
-          <div class="event-card card-3d" data-tilt>
-            <div class="glare"></div>
-            <div class="event-icon">🍽️</div>
-            <h3>Festive Feast & Fun</h3>
-            <p>Enjoy delicious food, sweet treats, and candid photo moments celebrating our little one.</p>
+
+          <div class="card-3d-wrap">
+            <div class="mini-event-card card-3d" data-tilt>
+              <div class="glare"></div>
+              <div class="mini-event-icon">🎂</div>
+              <div>
+                <h4>Grand 1st Birthday Cake Cutting</h4>
+                <p>Celebrate her very first milestone candle surrounded by family and friends.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-3d-wrap">
+            <div class="mini-event-card card-3d" data-tilt>
+              <div class="glare"></div>
+              <div class="mini-event-icon">🍽️</div>
+              <div>
+                <h4>Festive Lunch & Photos</h4>
+                <p>Enjoy a delicious celebratory feast and capture joyful memories together.</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <footer>
-      With love & warm wishes for <strong>Dhaanvi Sri Bhavani's 1st Birthday</strong> • December 27, 2026
+      We warmly await your presence at <strong>LS Landmark, Malikipuram</strong> on <strong>Dec 27, 2026 at 11:00 AM</strong> for <strong>Dhaanvi Sri Bhavani's 1st Birthday</strong>!
     </footer>
   </main>
 
-  <!-- Full-Screen Photo Lightbox -->
+  <!-- Fullscreen Photo Lightbox -->
   <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo Preview">
     <div class="lightbox-inner">
       <img id="lbImg" src="" alt="Dhaanvi Sri Bhavani" />
@@ -880,161 +1175,256 @@
   </div>
 
   <script>
-    // 1. Photo Gallery Data (Includes 050A8143.jpg + all 10 milestone photos)
-    const photos = [
-      { file: '050A8143.jpg', title: 'Birthday Star', tag: 'Turning 1' },
+    // 1. Exact 8 Photos in Your Birthday Folder
+    const galleryPhotos = [
       { file: '050A7633.jpg', title: 'Snow Castle Dream', tag: 'Royal Smile' },
       { file: '050A7642.jpg', title: 'Pastel Princess', tag: 'Sweet Giggles' },
       { file: '050A7657.jpg', title: 'Garden Fairytale', tag: 'Little Queen' },
       { file: '050A7684.jpg', title: 'Traditional Grace', tag: 'Festive Joy' },
-      { file: '050A7812.jpg', title: 'Little Pianist', tag: 'Tiny Maestro' },
-      { file: '050A7832.jpg', title: 'Musical Smiles', tag: 'Happy Heart' },
-      { file: '050A7880.jpg', title: 'Playtime Wonder', tag: 'Curious Eyes' },
+      { file: '050A7832.jpg', title: 'Musical Smiles', tag: 'Little Pianist' },
       { file: '050A7904.jpg', title: 'Sunshine & Smiles', tag: 'Pure Joy' },
       { file: '050A7950.jpg', title: 'Little Chef Dhaanvi', tag: 'Cutie Pie' },
-      { file: '050A7970.jpg', title: 'Sweetest Giggle', tag: 'Milestone' }
+      { file: '050A8143.jpg', title: 'Birthday Star', tag: 'Turning 1' }
     ];
 
-    // Background Image Preloader for instant switching & smooth gallery scrolling
+    // Preload all 8 images smoothly
     window.addEventListener('load', () => {
-      photos.forEach((p, idx) => {
-        if (idx === 0) return;
+      galleryPhotos.forEach(p => {
         const img = new Image();
         img.decoding = 'async';
         img.src = p.file;
       });
     });
 
-    // Hero Portrait Switcher
-    const heroPhoto = document.getElementById('heroPhoto');
-    const switchPills = document.querySelectorAll('.switch-pill');
+    // 2. Interactive 3D Coverflow Carousel
+    const stage = document.getElementById('coverflowStage');
+    const dotsContainer = document.getElementById('cfDots');
+    const thumbStrip = document.getElementById('thumbStrip');
+    let activeSlide = 0;
 
-    switchPills.forEach(pill => {
-      pill.addEventListener('click', () => {
-        const targetSrc = pill.getAttribute('data-photo');
-        if (heroPhoto.getAttribute('src') === targetSrc) return;
-        switchPills.forEach(b => b.classList.remove('active'));
-        pill.classList.add('active');
-        heroPhoto.style.opacity = '0.25';
-        setTimeout(() => {
-          heroPhoto.src = targetSrc;
-          heroPhoto.onload = () => { heroPhoto.style.opacity = '1'; };
-        }, 140);
-      });
-    });
-
-    // Build 3D Gallery Grid
-    const galleryGrid = document.getElementById('galleryGrid');
-    photos.forEach((item, index) => {
-      const wrap = document.createElement('div');
-      wrap.className = 'card-3d-wrap';
-      wrap.innerHTML = `
-        <div class="photo-card card-3d" data-tilt data-index="${index}">
-          <div class="glare"></div>
-          <div class="photo-thumb">
-            <img src="${item.file}" alt="${item.title} - Dhaanvi Sri Bhavani" loading="${index < 4 ? 'eager' : 'lazy'}" decoding="async" />
-          </div>
-          <div class="photo-caption">
-            <span>${item.title}</span>
-            <small>${item.tag}</small>
+    galleryPhotos.forEach((item, idx) => {
+      // Slide
+      const slide = document.createElement('div');
+      slide.className = 'cf-slide';
+      slide.innerHTML = `
+        <div class="cf-slide-inner">
+          <img src="${item.file}" alt="${item.title} - Dhaanvi Sri Bhavani" loading="${idx < 3 ? 'eager' : 'lazy'}" decoding="async" />
+          <div class="cf-slide-caption">
+            <strong>${item.title}</strong>
+            <span>${item.tag}</span>
           </div>
         </div>
       `;
-      galleryGrid.appendChild(wrap);
+      slide.addEventListener('click', () => {
+        if (idx === activeSlide) {
+          openLightbox(idx);
+        } else {
+          goToSlide(idx);
+        }
+      });
+      stage.appendChild(slide);
+
+      // Dot
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'cf-dot';
+      dot.setAttribute('aria-label', `Go to photo ${idx + 1}`);
+      dot.addEventListener('click', () => goToSlide(idx));
+      dotsContainer.appendChild(dot);
+
+      // Thumbnail
+      const thumb = document.createElement('div');
+      thumb.className = 'thumb-item';
+      thumb.innerHTML = `<img src="${item.file}" alt="${item.title}" loading="lazy" decoding="async" />`;
+      thumb.addEventListener('click', () => goToSlide(idx));
+      thumbStrip.appendChild(thumb);
     });
 
-    // 2. Interactive 3D Card Tilt Physics (Mouse + Mobile Touch)
-    function bind3DCards() {
-      const cards = document.querySelectorAll('[data-tilt]');
-      cards.forEach(card => {
-        const glare = card.querySelector('.glare');
+    const slides = Array.from(stage.querySelectorAll('.cf-slide'));
+    const dots = Array.from(dotsContainer.querySelectorAll('.cf-dot'));
+    const thumbs = Array.from(thumbStrip.querySelectorAll('.thumb-item'));
 
-        const updateTilt = (clientX, clientY) => {
-          const rect = card.getBoundingClientRect();
-          const x = clientX - rect.left;
-          const y = clientY - rect.top;
-          const px = Math.max(0, Math.min(1, x / rect.width));
-          const py = Math.max(0, Math.min(1, y / rect.height));
-          const rotateY = (px - 0.5) * 16;
-          const rotateX = (0.5 - py) * 16;
+    function renderCoverflow() {
+      const total = slides.length;
+      const isMobile = window.innerWidth < 640;
+      const spreadX = isMobile ? 128 : 215;
 
-          card.classList.add('tilting');
-          card.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.02, 1.02, 1.02)`;
-          if (glare) {
-            glare.style.setProperty('--gx', `${(px * 100).toFixed(1)}%`);
-            glare.style.setProperty('--gy', `${(py * 100).toFixed(1)}%`);
-          }
-        };
+      slides.forEach((slide, i) => {
+        let offset = i - activeSlide;
+        if (offset > total / 2) offset -= total;
+        if (offset < -total / 2) offset += total;
 
-        const resetTilt = () => {
-          card.classList.remove('tilting');
-          card.style.transform = 'rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
-        };
+        const abs = Math.abs(offset);
+        if (abs > 2) {
+          slide.style.opacity = '0';
+          slide.style.pointerEvents = 'none';
+          slide.style.transform = `translate3d(${offset * spreadX}px, 0, -450px) scale(0.6)`;
+          slide.style.zIndex = '0';
+          return;
+        }
 
-        card.addEventListener('mousemove', e => updateTilt(e.clientX, e.clientY));
-        card.addEventListener('mouseleave', resetTilt);
-        card.addEventListener('touchmove', e => {
-          if (e.touches && e.touches[0]) {
-            updateTilt(e.touches[0].clientX, e.touches[0].clientY);
-          }
-        }, { passive: true });
-        card.addEventListener('touchend', resetTilt);
-        card.addEventListener('touchcancel', resetTilt);
+        const translateX = offset * spreadX;
+        const translateZ = -abs * 130;
+        const rotateY = offset * -24;
+        const scale = 1 - abs * 0.14;
+
+        slide.style.opacity = abs === 0 ? '1' : abs === 1 ? '0.82' : '0.45';
+        slide.style.filter = abs === 0 ? 'brightness(1.03)' : 'brightness(0.75)';
+        slide.style.pointerEvents = 'auto';
+        slide.style.zIndex = String(10 - abs);
+        slide.style.transform = `translate3d(${translateX}px, 0, ${translateZ}px) rotateY(${rotateY}deg) scale(${scale})`;
       });
-    }
-    bind3DCards();
 
-    // 3. Lightbox Modal
+      dots.forEach((d, i) => d.classList.toggle('active', i === activeSlide));
+      thumbs.forEach((t, i) => t.classList.toggle('active', i === activeSlide));
+    }
+
+    function goToSlide(idx) {
+      activeSlide = (idx + slides.length) % slides.length;
+      renderCoverflow();
+    }
+
+    document.getElementById('cfPrev').addEventListener('click', () => goToSlide(activeSlide - 1));
+    document.getElementById('cfNext').addEventListener('click', () => goToSlide(activeSlide + 1));
+    window.addEventListener('resize', renderCoverflow);
+    renderCoverflow();
+
+    // Touch Swipe on Coverflow
+    let touchStartX = 0;
+    const carouselShell = document.getElementById('carouselShell');
+    carouselShell.addEventListener('touchstart', e => {
+      touchStartX = e.touches[0].clientX;
+    }, { passive: true });
+    carouselShell.addEventListener('touchend', e => {
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(dx) > 40) {
+        goToSlide(dx < 0 ? activeSlide + 1 : activeSlide - 1);
+      }
+    }, { passive: true });
+
+    // Auto-advance carousel gently when not interacting
+    let autoSlideTimer = setInterval(() => goToSlide(activeSlide + 1), 4200);
+    carouselShell.addEventListener('pointerdown', () => clearInterval(autoSlideTimer), { once: true });
+
+    // 3. Interactive 3D Card Tilt Physics
+    document.querySelectorAll('[data-tilt]').forEach(card => {
+      const glare = card.querySelector('.glare');
+
+      const handleMove = (clientX, clientY) => {
+        const rect = card.getBoundingClientRect();
+        const px = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+        const py = Math.max(0, Math.min(1, (clientY - rect.top) / rect.height));
+        const rotateY = (px - 0.5) * 16;
+        const rotateX = (0.5 - py) * 16;
+
+        card.classList.add('tilting');
+        card.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.02, 1.02, 1.02)`;
+        if (glare) {
+          glare.style.setProperty('--gx', `${(px * 100).toFixed(1)}%`);
+          glare.style.setProperty('--gy', `${(py * 100).toFixed(1)}%`);
+        }
+      };
+
+      const reset = () => {
+        card.classList.remove('tilting');
+        card.style.transform = 'rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+      };
+
+      card.addEventListener('mousemove', e => handleMove(e.clientX, e.clientY));
+      card.addEventListener('mouseleave', reset);
+      card.addEventListener('touchmove', e => {
+        if (e.touches && e.touches[0]) handleMove(e.touches[0].clientX, e.touches[0].clientY);
+      }, { passive: true });
+      card.addEventListener('touchend', reset);
+      card.addEventListener('touchcancel', reset);
+    });
+
+    // 4. Fullscreen Lightbox
     const lightbox = document.getElementById('lightbox');
     const lbImg = document.getElementById('lbImg');
     const lbTitle = document.getElementById('lbTitle');
-    let currentLbIndex = 0;
+    let lbIndex = 0;
 
     function openLightbox(idx) {
-      currentLbIndex = (idx + photos.length) % photos.length;
-      lbImg.src = photos[currentLbIndex].file;
-      lbTitle.textContent = `${photos[currentLbIndex].title} • ${photos[currentLbIndex].tag}`;
+      lbIndex = (idx + galleryPhotos.length) % galleryPhotos.length;
+      lbImg.src = galleryPhotos[lbIndex].file;
+      lbTitle.textContent = `${galleryPhotos[lbIndex].title} • ${galleryPhotos[lbIndex].tag}`;
       lightbox.classList.add('open');
     }
 
-    galleryGrid.addEventListener('click', e => {
-      const card = e.target.closest('.photo-card');
-      if (card) {
-        openLightbox(Number(card.getAttribute('data-index')));
-      }
-    });
-
-    document.getElementById('lbPrev').addEventListener('click', () => openLightbox(currentLbIndex - 1));
-    document.getElementById('lbNext').addEventListener('click', () => openLightbox(currentLbIndex + 1));
+    document.getElementById('lbPrev').addEventListener('click', () => openLightbox(lbIndex - 1));
+    document.getElementById('lbNext').addEventListener('click', () => openLightbox(lbIndex + 1));
     document.getElementById('lbClose').addEventListener('click', () => lightbox.classList.remove('open'));
     lightbox.addEventListener('click', e => {
       if (e.target === lightbox) lightbox.classList.remove('open');
     });
 
-    // 4. Live Countdown Timer to Dec 27, 2026
-    const targetDate = new Date('2026-12-27T10:00:00').getTime();
+    // 5. Live Countdown to Dec 27, 2026 at 11:00 AM
+    const targetDate = new Date('2026-12-27T11:00:00').getTime();
     const cdDays = document.getElementById('cdDays');
     const cdHours = document.getElementById('cdHours');
     const cdMins = document.getElementById('cdMins');
     const cdSecs = document.getElementById('cdSecs');
 
     function updateCountdown() {
-      const now = Date.now();
-      const diff = Math.max(0, targetDate - now);
-      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
-      const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
-      const m = Math.floor((diff / (1000 * 60)) % 60);
-      const s = Math.floor((diff / 1000) % 60);
-
-      cdDays.textContent = String(d).padStart(2, '0');
-      cdHours.textContent = String(h).padStart(2, '0');
-      cdMins.textContent = String(m).padStart(2, '0');
-      cdSecs.textContent = String(s).padStart(2, '0');
+      const diff = Math.max(0, targetDate - Date.now());
+      cdDays.textContent = String(Math.floor(diff / 86400000)).padStart(2, '0');
+      cdHours.textContent = String(Math.floor((diff / 3600000) % 24)).padStart(2, '0');
+      cdMins.textContent = String(Math.floor((diff / 60000) % 60)).padStart(2, '0');
+      cdSecs.textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
     }
     updateCountdown();
     setInterval(updateCountdown, 1000);
 
-    // 5. Gentle Music-Box Melody (Web Audio API — Auto-starts & unlocks on first gesture)
+    // 6. Floating Gold & Rose Sparkle Confetti Canvas
+    const canvas = document.getElementById('celebrationCanvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    const colors = ['#FFD166', '#FF5DA2', '#FFF0B3', '#C77DFF', '#38BDF8'];
+    for (let i = 0; i < 48; i++) {
+      particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 3.2 + 1.2,
+        dx: (Math.random() - 0.5) * 0.45,
+        dy: Math.random() * 0.55 + 0.2,
+        color: colors[i % colors.length],
+        alpha: Math.random() * 0.65 + 0.25
+      });
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach(p => {
+        p.x += p.dx;
+        p.y += p.dy;
+        if (p.y > canvas.height) { p.y = -10; p.x = Math.random() * canvas.width; }
+        if (p.x > canvas.width) p.x = 0;
+        if (p.x < 0) p.x = canvas.width;
+
+        ctx.save();
+        ctx.globalAlpha = p.alpha;
+        ctx.fillStyle = p.color;
+        ctx.shadowBlur = 10;
+        ctx.shadowColor = p.color;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      });
+      requestAnimationFrame(animateParticles);
+    }
+    animateParticles();
+
+    // 7. Gentle Music-Box Melody (Auto-starts & unlocks on first tap)
     let audioCtx = null;
     let isPlaying = false;
     let melodyTimer = null;
@@ -1044,7 +1434,6 @@
     const musicLabel = document.getElementById('musicLabel');
     const audioToast = document.getElementById('audioToast');
 
-    // Happy Birthday Music-Box Notes (Frequencies in Hz & durations in ms)
     const melody = [
       [261.63, 340], [261.63, 220], [293.66, 520], [261.63, 520], [349.23, 520], [329.63, 920],
       [261.63, 340], [261.63, 220], [293.66, 520], [261.63, 520], [392.00, 520], [349.23, 920],
@@ -1058,14 +1447,12 @@
       const osc = audioCtx.createOscillator();
       const overtone = audioCtx.createOscillator();
       const gain = audioCtx.createGain();
+      const overtoneGain = audioCtx.createGain();
 
       osc.type = 'sine';
       osc.frequency.setValueAtTime(freq, now);
-
       overtone.type = 'triangle';
       overtone.frequency.setValueAtTime(freq * 2, now);
-
-      const overtoneGain = audioCtx.createGain();
       overtoneGain.gain.setValueAtTime(0.03, now);
 
       gain.gain.setValueAtTime(0.0001, now);
@@ -1095,9 +1482,7 @@
       isPlaying = playing;
       musicToggle.classList.toggle('playing', playing);
       musicLabel.textContent = playing ? 'Music On' : 'Play Music';
-      if (playing) {
-        audioToast.classList.add('hidden');
-      }
+      if (playing) audioToast.classList.add('hidden');
     }
 
     async function startMusic(isAutoAttempt = false) {
@@ -1119,9 +1504,7 @@
           audioToast.classList.remove('hidden');
         }
       } catch (err) {
-        if (isAutoAttempt) {
-          audioToast.classList.remove('hidden');
-        }
+        if (isAutoAttempt) audioToast.classList.remove('hidden');
       }
     }
 
@@ -1141,20 +1524,13 @@
     });
 
     const unlockEvents = ['pointerdown', 'touchstart', 'click', 'keydown'];
-    function handleFirstInteraction() {
-      startMusic(false);
-    }
+    function handleFirstInteraction() { startMusic(false); }
     function removeUnlockListeners() {
       unlockEvents.forEach(evt => window.removeEventListener(evt, handleFirstInteraction));
     }
     unlockEvents.forEach(evt => window.addEventListener(evt, handleFirstInteraction, { passive: true }));
 
-    // Attempt immediate playback on load
-    window.addEventListener('DOMContentLoaded', () => {
-      startMusic(true);
-    });
+    window.addEventListener('DOMContentLoaded', () => startMusic(true));
   </script>
 </body>
 </html>
-
-```
