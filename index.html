@@ -591,41 +591,6 @@
       background: linear-gradient(135deg, #FFD166, #FF5DA2);
     }
 
-    /* Thumbnail Strip for Instant Jump */
-    .thumb-strip {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 18px;
-    }
-
-    .thumb-item {
-      width: 54px;
-      height: 66px;
-      border-radius: 12px;
-      overflow: hidden;
-      border: 2px solid transparent;
-      opacity: 0.55;
-      cursor: pointer;
-      transition: all 0.25s ease;
-      background: #230E3B;
-    }
-
-    .thumb-item img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .thumb-item.active {
-      opacity: 1;
-      border-color: var(--gold-primary);
-      transform: translateY(-4px) scale(1.06);
-      box-shadow: 0 8px 18px rgba(255, 209, 102, 0.4);
-    }
-
     /* Venue & Celebration Details Card */
     .venue-showcase {
       display: grid;
@@ -979,8 +944,6 @@
           <div id="cfDots" class="cf-dots"></div>
           <button id="cfNext" class="cf-nav-btn" type="button" aria-label="Next photo">›</button>
         </div>
-
-        <div id="thumbStrip" class="thumb-strip"></div>
       </div>
     </section>
 
@@ -1118,7 +1081,6 @@
     // 2. Interactive 3D Coverflow Carousel
     const stage = document.getElementById('coverflowStage');
     const dotsContainer = document.getElementById('cfDots');
-    const thumbStrip = document.getElementById('thumbStrip');
     let activeSlide = 0;
 
     galleryPhotos.forEach((item, idx) => {
@@ -1150,18 +1112,10 @@
       dot.setAttribute('aria-label', `Go to photo ${idx + 1}`);
       dot.addEventListener('click', () => goToSlide(idx));
       dotsContainer.appendChild(dot);
-
-      // Thumbnail
-      const thumb = document.createElement('div');
-      thumb.className = 'thumb-item';
-      thumb.innerHTML = `<img src="${item.file}" alt="${item.title}" loading="lazy" decoding="async" />`;
-      thumb.addEventListener('click', () => goToSlide(idx));
-      thumbStrip.appendChild(thumb);
     });
 
     const slides = Array.from(stage.querySelectorAll('.cf-slide'));
     const dots = Array.from(dotsContainer.querySelectorAll('.cf-dot'));
-    const thumbs = Array.from(thumbStrip.querySelectorAll('.thumb-item'));
 
     function renderCoverflow() {
       const total = slides.length;
@@ -1195,7 +1149,6 @@
       });
 
       dots.forEach((d, i) => d.classList.toggle('active', i === activeSlide));
-      thumbs.forEach((t, i) => t.classList.toggle('active', i === activeSlide));
     }
 
     function goToSlide(idx) {
@@ -1343,7 +1296,7 @@
     }
     animateParticles();
 
-    // 7. Automatic Background Music-Box Melody (Buttonless)
+    // 7. Automatic Background Music-Box Melody (Immediate + Scroll/Touch/Click Unlock)
     let audioCtx = null;
     let isPlaying = false;
     let noteIndex = 0;
@@ -1392,8 +1345,13 @@
       setTimeout(scheduleNextNote, dur + 70);
     }
 
+    // Create a silent HTMLAudioElement loop to help unlock mobile media sessions on scroll/touch
+    const silentUnlockAudio = new Audio('data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA');
+    silentUnlockAudio.loop = true;
+
     async function initAutoMusic() {
       try {
+        silentUnlockAudio.play().catch(() => {});
         if (!audioCtx) {
           const AudioContextClass = window.AudioContext || window.webkitAudioContext;
           audioCtx = new AudioContextClass();
@@ -1404,20 +1362,32 @@
         if (audioCtx.state === 'running' && !isPlaying) {
           isPlaying = true;
           scheduleNextNote();
-          unlockEvents.forEach(evt => window.removeEventListener(evt, initAutoMusic));
+          clearInterval(retryTimer);
+          unlockEvents.forEach(evt => {
+            window.removeEventListener(evt, initAutoMusic);
+            document.removeEventListener(evt, initAutoMusic);
+          });
         }
-      } catch (err) {
-        // Silently wait for first user interaction if browser autoplay policy requires it
-      }
+      } catch (err) {}
     }
 
-    const unlockEvents = ['pointerdown', 'touchstart', 'click', 'scroll', 'keydown'];
-    unlockEvents.forEach(evt => window.addEventListener(evt, initAutoMusic, { passive: true }));
+    const unlockEvents = ['pointerdown', 'pointermove', 'touchstart', 'touchmove', 'touchend', 'wheel', 'scroll', 'click', 'keydown'];
+    unlockEvents.forEach(evt => {
+      window.addEventListener(evt, initAutoMusic, { passive: true, capture: true });
+      document.addEventListener(evt, initAutoMusic, { passive: true, capture: true });
+    });
 
-    // Trigger immediately on script execution, DOMContentLoaded, and window load
+    // Attempt immediately on load + periodic retry for desktop browsers with prior engagement
     initAutoMusic();
     window.addEventListener('DOMContentLoaded', initAutoMusic);
     window.addEventListener('load', initAutoMusic);
+    const retryTimer = setInterval(() => {
+      if (isPlaying) {
+        clearInterval(retryTimer);
+      } else {
+        initAutoMusic();
+      }
+    }, 500);
   </script>
 </body>
 </html>
