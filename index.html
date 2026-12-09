@@ -896,6 +896,73 @@
       cursor: pointer;
       font-size: 0.86rem;
     }
+    /* Invited By / Host Card */
+    .host-section {
+      margin-top: 44px;
+      max-width: 680px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .host-card {
+      background: linear-gradient(155deg, rgba(44, 18, 74, 0.92), rgba(22, 9, 39, 0.96));
+      border: 1.5px solid rgba(255, 209, 102, 0.45);
+      border-radius: 28px;
+      padding: 30px 24px;
+      text-align: center;
+      box-shadow: var(--shadow-3d);
+    }
+
+    .host-emblem {
+      width: 54px;
+      height: 54px;
+      margin: 0 auto 12px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(255, 209, 102, 0.22), rgba(255, 93, 162, 0.25));
+      border: 1.5px solid rgba(255, 209, 102, 0.5);
+      display: grid;
+      place-items: center;
+      font-size: 1.5rem;
+      box-shadow: 0 0 22px rgba(255, 209, 102, 0.28);
+      transform: translateZ(24px);
+    }
+
+    .host-kicker {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--pink-soft);
+      margin-bottom: 6px;
+    }
+
+    .host-label {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.05rem;
+      color: var(--text-soft);
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .host-names {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(1.5rem, 5.5vw, 2.25rem);
+      font-weight: 900;
+      background: linear-gradient(135deg, #FFF0B3 0%, #FFD166 50%, #FF7EB6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      line-height: 1.25;
+      margin-bottom: 8px;
+      transform: translateZ(20px);
+    }
+
+    .host-note {
+      font-size: 0.92rem;
+      color: var(--text-soft);
+      max-width: 440px;
+      margin: 0 auto;
+    }
 
     /* Footer */
     footer {
@@ -1150,6 +1217,19 @@
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+    <!-- Invited By Section -->
+    <section class="host-section" aria-label="Invited By">
+      <div class="card-3d-wrap">
+        <div class="host-card card-3d" data-tilt>
+          <div class="glare"></div>
+          <div class="host-emblem">💝</div>
+          <span class="host-kicker">With Love & Warmest Regards</span>
+          <p class="host-label">Invited by</p>
+          <h2 class="host-names">Sriram & Sandhya</h2>
+          <p class="host-note">We warmly look forward to celebrating our little princess's 1st birthday with you and your family!</p>
         </div>
       </div>
     </section>
