@@ -84,7 +84,7 @@
       margin: 0 auto;
       display: flex;
       align-items: center;
-      justify-content: space-between;
+      justify-content: center;
       gap: 10px;
     }
 
@@ -94,86 +94,13 @@
       gap: 8px;
       font-family: 'Fredoka', sans-serif;
       font-weight: 600;
-      font-size: 0.96rem;
+      font-size: 0.98rem;
       color: var(--gold-bright);
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 209, 102, 0.35);
-      padding: 7px 14px;
+      padding: 7px 18px;
       border-radius: 999px;
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
-    }
-
-    .music-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      border: 1px solid rgba(255, 240, 179, 0.5);
-      cursor: pointer;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-weight: 700;
-      font-size: 0.84rem;
-      color: #1A092B;
-      background: linear-gradient(135deg, #FFD166, #FF85B3);
-      padding: 9px 16px;
-      border-radius: 999px;
-      box-shadow: 0 0 20px rgba(255, 133, 179, 0.45);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .music-btn:active {
-      transform: scale(0.95);
-    }
-
-    .eq-bars {
-      display: inline-flex;
-      align-items: flex-end;
-      gap: 2px;
-      height: 12px;
-    }
-
-    .eq-bars span {
-      width: 3px;
-      height: 4px;
-      background: #1A092B;
-      border-radius: 2px;
-    }
-
-    .music-btn.playing .eq-bars span:nth-child(1) { animation: eq 0.55s ease-in-out infinite alternate; }
-    .music-btn.playing .eq-bars span:nth-child(2) { animation: eq 0.4s ease-in-out infinite alternate 0.15s; }
-    .music-btn.playing .eq-bars span:nth-child(3) { animation: eq 0.65s ease-in-out infinite alternate 0.3s; }
-
-    @keyframes eq {
-      0% { height: 4px; }
-      100% { height: 12px; }
-    }
-
-    /* Floating Autoplay Unlock Pill */
-    .audio-toast {
-      position: fixed;
-      bottom: 18px;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 60;
-      background: linear-gradient(135deg, #FF5DA2, #9D4EDD);
-      color: #fff;
-      padding: 11px 20px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      box-shadow: 0 12px 30px rgba(255, 93, 162, 0.5);
-      border: 1px solid rgba(255, 255, 255, 0.45);
-      cursor: pointer;
-      white-space: nowrap;
-      transition: opacity 0.35s ease, transform 0.35s ease;
-    }
-
-    .audio-toast.hidden {
-      opacity: 0;
-      pointer-events: none;
-      transform: translateX(-50%) translateY(24px);
     }
 
     /* Main Container */
@@ -258,8 +185,8 @@
 
     .hero-title {
       font-family: 'Cinzel Decorative', serif;
-      font-size: clamp(2.1rem, 7.2vw, 3.6rem);
-      line-height: 1.15;
+      font-size: clamp(1.95rem, 6.8vw, 3.35rem);
+      line-height: 1.18;
       color: #FFFFFF;
       text-shadow: 0 6px 24px rgba(255, 93, 162, 0.35);
       margin-bottom: 14px;
@@ -267,6 +194,7 @@
 
     .hero-title span {
       display: block;
+      margin-top: 4px;
       background: linear-gradient(135deg, #FFF0B3 0%, #FFD166 45%, #FF7EB6 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
@@ -410,13 +338,13 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: linear-gradient(to top, rgba(16, 5, 29, 0.85) 0%, rgba(16, 5, 29, 0.1) 42%, transparent 100%);
+      background: linear-gradient(to bottom, rgba(16, 5, 29, 0.65) 0%, transparent 32%, transparent 100%);
       pointer-events: none;
     }
 
     .hero-floating-crest {
       position: absolute;
-      bottom: 14px;
+      top: 14px;
       left: 14px;
       right: 14px;
       z-index: 3;
@@ -533,7 +461,7 @@
       margin-top: 5px;
     }
 
-    /* Interactive 3D Coverflow Carousel + Editorial Memory Showcase */
+    /* Interactive 3D Coverflow Carousel */
     .carousel-shell {
       position: relative;
       max-width: 960px;
@@ -923,30 +851,21 @@
   <!-- Sticky Top Bar -->
   <header class="top-bar">
     <div class="top-bar-inner">
-      <div class="brand-badge">👑 Dhaanvi • 1st Birthday</div>
-      <button id="musicToggle" class="music-btn" type="button" aria-label="Toggle birthday music">
-        <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span id="musicLabel">Play Music</span>
-      </button>
+      <div class="brand-badge">👑 Dhaanvi Sri Bhavani • 1st Birthday</div>
     </div>
   </header>
-
-  <!-- Floating Autoplay Unlock Prompt -->
-  <div id="audioToast" class="audio-toast hidden" role="button" tabindex="0">
-    🎵 Tap anywhere to start birthday music
-  </div>
 
   <main class="container">
     <!-- Hero Section -->
     <section class="hero">
       <div class="hero-copy">
-        <div class="royal-pill">✨ Dhaanvi Turns 1 • Dec 27, 2026</div>
+        <div class="royal-pill">✨ 365 Days of Pure Joy • Dec 27, 2026</div>
         <h1 class="hero-title">
-          Royal 1st Birthday
+          Our Little Miracle Turns One
           <span>Dhaanvi Sri Bhavani</span>
         </h1>
         <p class="hero-subtitle">
-          One magical year of giggles, tiny footsteps, and endless blessings! Join our family as we celebrate our little princess turning ONE.
+          Twelve months of sweet giggles, tiny footsteps, and boundless love. Come bless our little princess as she celebrates her very first milestone!
         </p>
 
         <div class="hero-meta-grid">
@@ -983,17 +902,11 @@
         </div>
       </div>
 
-      <!-- 3D Hero Portrait Frame (050A8143.jpg) -->
+      <!-- 3D Hero Portrait Frame (050A8143.jpg with Top Crest) -->
       <div class="card-3d-wrap">
         <div class="hero-royal-frame card-3d" data-tilt>
           <div class="glare"></div>
           <div class="hero-royal-inner">
-            <img
-              src="050A8143.jpg"
-              alt="Dhaanvi Sri Bhavani 1st Birthday Portrait"
-              fetchpriority="high"
-              decoding="async"
-            />
             <div class="hero-floating-crest">
               <div>
                 <strong>Dhaanvi Turns 1</strong>
@@ -1001,6 +914,12 @@
               </div>
               <div class="one-medallion">1</div>
             </div>
+            <img
+              src="050A8143.jpg"
+              alt="Dhaanvi Sri Bhavani 1st Birthday Portrait"
+              fetchpriority="high"
+              decoding="async"
+            />
           </div>
         </div>
       </div>
@@ -1424,15 +1343,10 @@
     }
     animateParticles();
 
-    // 7. Gentle Music-Box Melody (Auto-starts & unlocks on first tap)
+    // 7. Automatic Background Music-Box Melody (Buttonless)
     let audioCtx = null;
     let isPlaying = false;
-    let melodyTimer = null;
     let noteIndex = 0;
-
-    const musicToggle = document.getElementById('musicToggle');
-    const musicLabel = document.getElementById('musicLabel');
-    const audioToast = document.getElementById('audioToast');
 
     const melody = [
       [261.63, 340], [261.63, 220], [293.66, 520], [261.63, 520], [349.23, 520], [329.63, 920],
@@ -1475,17 +1389,10 @@
       const [freq, dur] = melody[noteIndex % melody.length];
       playBellNote(freq, dur);
       noteIndex++;
-      melodyTimer = setTimeout(scheduleNextNote, dur + 70);
+      setTimeout(scheduleNextNote, dur + 70);
     }
 
-    function updateMusicUI(playing) {
-      isPlaying = playing;
-      musicToggle.classList.toggle('playing', playing);
-      musicLabel.textContent = playing ? 'Music On' : 'Play Music';
-      if (playing) audioToast.classList.add('hidden');
-    }
-
-    async function startMusic(isAutoAttempt = false) {
+    async function initAutoMusic() {
       try {
         if (!audioCtx) {
           const AudioContextClass = window.AudioContext || window.webkitAudioContext;
@@ -1494,43 +1401,23 @@
         if (audioCtx.state === 'suspended') {
           await audioCtx.resume();
         }
-        if (audioCtx.state === 'running') {
-          if (!isPlaying) {
-            updateMusicUI(true);
-            scheduleNextNote();
-          }
-          removeUnlockListeners();
-        } else if (isAutoAttempt) {
-          audioToast.classList.remove('hidden');
+        if (audioCtx.state === 'running' && !isPlaying) {
+          isPlaying = true;
+          scheduleNextNote();
+          unlockEvents.forEach(evt => window.removeEventListener(evt, initAutoMusic));
         }
       } catch (err) {
-        if (isAutoAttempt) audioToast.classList.remove('hidden');
+        // Silently wait for first user interaction if browser autoplay policy requires it
       }
     }
 
-    function stopMusic() {
-      updateMusicUI(false);
-      clearTimeout(melodyTimer);
-    }
+    const unlockEvents = ['pointerdown', 'touchstart', 'click', 'scroll', 'keydown'];
+    unlockEvents.forEach(evt => window.addEventListener(evt, initAutoMusic, { passive: true }));
 
-    musicToggle.addEventListener('click', e => {
-      e.stopPropagation();
-      if (isPlaying) {
-        stopMusic();
-        removeUnlockListeners();
-      } else {
-        startMusic(false);
-      }
-    });
-
-    const unlockEvents = ['pointerdown', 'touchstart', 'click', 'keydown'];
-    function handleFirstInteraction() { startMusic(false); }
-    function removeUnlockListeners() {
-      unlockEvents.forEach(evt => window.removeEventListener(evt, handleFirstInteraction));
-    }
-    unlockEvents.forEach(evt => window.addEventListener(evt, handleFirstInteraction, { passive: true }));
-
-    window.addEventListener('DOMContentLoaded', () => startMusic(true));
+    // Trigger immediately on script execution, DOMContentLoaded, and window load
+    initAutoMusic();
+    window.addEventListener('DOMContentLoaded', initAutoMusic);
+    window.addEventListener('load', initAutoMusic);
   </script>
 </body>
 </html>
