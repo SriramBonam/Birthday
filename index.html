@@ -1,0 +1,1431 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhaanvi Sri Bhavani Turns ONE! | 1st Birthday Invitation</title>
+  <meta name="description" content="Join us to celebrate Dhaanvi Sri Bhavani's 1st Birthday on Sunday, December 27, 2026!" />
+
+  <!-- Google Fonts: Fredoka (playful 3D rounded display) & Plus Jakarta Sans (clean body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Canvas Confetti for celebratory pops -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Fredoka', 'cursive', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            blush: {
+              50: '#FFF5F8',
+              100: '#FFE4EE',
+              200: '#FFC6DC',
+              300: '#FF98C0',
+              400: '#FF639E',
+              500: '#F43B80',
+            },
+            skyDream: {
+              50: '#F0F9FF',
+              100: '#DFF2FE',
+              200: '#BAE6FD',
+              300: '#7DD3FC',
+              400: '#38BDF8',
+              500: '#0EA5E9',
+            },
+            lavenderPop: {
+              50: '#F8F5FF',
+              100: '#EFE8FF',
+              200: '#DFD1FF',
+              300: '#C4ABFF',
+              400: '#A37BFF',
+            },
+            creamSoft: '#FFFDF9',
+            butterGold: '#FFD166',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* ==========================================================================
+       3D CLAYMORPHISM & PLAYFUL TOYLAND DESIGN TOKENS
+       ========================================================================== */
+    :root {
+      --clay-pink: 0 18px 32px -10px rgba(244, 59, 128, 0.25),
+                   inset 0 -6px 12px rgba(244, 59, 128, 0.14),
+                   inset 0 6px 12px rgba(255, 255, 255, 0.9);
+      --clay-white: 0 22px 40px -12px rgba(109, 89, 146, 0.16),
+                    inset 0 -6px 14px rgba(223, 209, 255, 0.35),
+                    inset 0 6px 14px rgba(255, 255, 255, 1);
+      --clay-blue: 0 18px 32px -10px rgba(14, 165, 233, 0.25),
+                   inset 0 -6px 12px rgba(14, 165, 233, 0.16),
+                   inset 0 6px 12px rgba(255, 255, 255, 0.92);
+      --clay-gold: 0 16px 28px -8px rgba(245, 158, 11, 0.32),
+                   inset 0 -5px 10px rgba(217, 119, 6, 0.22),
+                   inset 0 6px 12px rgba(255, 251, 235, 0.95);
+    }
+
+    body {
+      background: radial-gradient(circle at 12% 10%, #FFE8F1 0%, transparent 38%),
+                  radial-gradient(circle at 88% 18%, #E0F4FF 0%, transparent 40%),
+                  radial-gradient(circle at 50% 55%, #F4EEFF 0%, transparent 48%),
+                  radial-gradient(circle at 85% 88%, #FFF3D6 0%, transparent 42%),
+                  #FFFDF9;
+      color: #362C47;
+      overflow-x: hidden;
+    }
+
+    .clay-card {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(255, 255, 255, 0.95);
+      box-shadow: var(--clay-white);
+      border-radius: 2rem;
+    }
+
+    .clay-pill-pink {
+      background: linear-gradient(145deg, #FF7EB3 0%, #FF4E91 100%);
+      box-shadow: 0 12px 24px -6px rgba(255, 78, 145, 0.45),
+                  inset 0 -4px 8px rgba(190, 24, 93, 0.3),
+                  inset 0 4px 8px rgba(255, 255, 255, 0.65);
+    }
+
+    .clay-pill-blue {
+      background: linear-gradient(145deg, #60CFFF 0%, #24A8F0 100%);
+      box-shadow: 0 12px 24px -6px rgba(36, 168, 240, 0.4),
+                  inset 0 -4px 8px rgba(3, 105, 161, 0.25),
+                  inset 0 4px 8px rgba(255, 255, 255, 0.7);
+    }
+
+    .clay-pill-gold {
+      background: linear-gradient(145deg, #FFE082 0%, #FFB703 100%);
+      box-shadow: 0 12px 24px -6px rgba(255, 183, 3, 0.42),
+                  inset 0 -4px 8px rgba(180, 83, 9, 0.22),
+                  inset 0 4px 8px rgba(255, 255, 255, 0.75);
+    }
+
+    .clay-block-1 {
+      background: linear-gradient(160deg, #FFF0F6 0%, #FFD6E7 100%);
+      box-shadow: var(--clay-pink);
+      border: 2px solid #FFFFFF;
+    }
+
+    .clay-block-2 {
+      background: linear-gradient(160deg, #EBF8FF 0%, #CBEBFF 100%);
+      box-shadow: var(--clay-blue);
+      border: 2px solid #FFFFFF;
+    }
+
+    .clay-block-3 {
+      background: linear-gradient(160deg, #F5F0FF 0%, #E4D7FF 100%);
+      box-shadow: var(--clay-white);
+      border: 2px solid #FFFFFF;
+    }
+
+    .clay-block-4 {
+      background: linear-gradient(160deg, #FFFBEB 0%, #FDE68A 100%);
+      box-shadow: var(--clay-gold);
+      border: 2px solid #FFFFFF;
+    }
+
+    /* 3D Extruded Text Effect */
+    .text-3d-title {
+      text-shadow:
+        0 2px 0 #FFD1E3,
+        0 4px 0 #FFB3D1,
+        0 10px 22px rgba(244, 59, 128, 0.22);
+    }
+
+    .text-3d-gold {
+      text-shadow:
+        0 2px 0 #F59E0B,
+        0 5px 14px rgba(245, 158, 11, 0.35);
+    }
+
+    /* Floating Animations */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-14px) rotate(3deg); }
+    }
+
+    @keyframes floatReverse {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-12px) rotate(-4deg); }
+    }
+
+    @keyframes gentlePulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+    }
+
+    @keyframes spinVinyl {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes eqBounce {
+      0%, 100% { height: 6px; }
+      50% { height: 18px; }
+    }
+
+    .animate-float-slow {
+      animation: floatSlow 5.5s ease-in-out infinite;
+    }
+
+    .animate-float-reverse {
+      animation: floatReverse 6.5s ease-in-out infinite;
+    }
+
+    .animate-pulse-soft {
+      animation: gentlePulse 3.2s ease-in-out infinite;
+    }
+
+    .spin-vinyl {
+      animation: spinVinyl 6s linear infinite;
+    }
+
+    .eq-bar {
+      animation: eqBounce 0.7s ease-in-out infinite;
+    }
+    .eq-bar:nth-child(2) { animation-delay: 0.2s; }
+    .eq-bar:nth-child(3) { animation-delay: 0.4s; }
+
+    /* Interactive 3D Tilt Wrapper */
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+    }
+    .tilt-card:hover {
+      transform: translateY(-6px) scale(1.015);
+    }
+
+    /* Tactile 3D Button Press */
+    .btn-3d {
+      transition: transform 0.16s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.2s ease;
+    }
+    .btn-3d:hover {
+      transform: translateY(-3px) scale(1.02);
+      filter: brightness(1.03);
+    }
+    .btn-3d:active {
+      transform: translateY(2px) scale(0.98);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FFF5F8;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #FF98C0, #A37BFF);
+      border-radius: 9999px;
+      border: 2px solid #FFF5F8;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-blush-200 selection:text-blush-500">
+
+  <!-- ========================================================================
+       FLOATING 3D BACKGROUND DECORATIONS (Balloons, Clouds, Stars, Crown)
+       ======================================================================== -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
+    <!-- Top Left 3D Pastel Pink Balloon -->
+    <div class="parallax-el absolute -top-6 -left-6 sm:left-6 sm:top-6 w-28 sm:w-36 opacity-90 animate-float-slow" data-speed="0.03">
+      <svg viewBox="0 0 140 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="pinkBalloon" cx="35%" cy="30%" r="65%">
+            <stop offset="0%" stop-color="#FFD6E8" />
+            <stop offset="45%" stop-color="#FF7EB3" />
+            <stop offset="100%" stop-color="#E11D74" />
+          </radialGradient>
+        </defs>
+        <path d="M70 128 C68 148, 76 160, 68 176" stroke="#F472B6" stroke-width="2.5" stroke-linecap="round" />
+        <path d="M63 125 L77 125 L70 133 Z" fill="#E11D74" />
+        <ellipse cx="70" cy="68" rx="50" ry="58" fill="url(#pinkBalloon)" />
+        <ellipse cx="52" cy="44" rx="11" ry="18" transform="rotate(-24 52 44)" fill="white" fill-opacity="0.55" />
+      </svg>
+    </div>
+
+    <!-- Top Right 3D Sky Blue Balloon -->
+    <div class="parallax-el absolute top-14 -right-6 sm:right-8 w-24 sm:w-32 opacity-90 animate-float-reverse" data-speed="-0.04">
+      <svg viewBox="0 0 140 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="blueBalloon" cx="35%" cy="30%" r="65%">
+            <stop offset="0%" stop-color="#E0F7FF" />
+            <stop offset="45%" stop-color="#60CFFF" />
+            <stop offset="100%" stop-color="#0284C7" />
+          </radialGradient>
+        </defs>
+        <path d="M70 128 C74 148, 64 160, 72 176" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" />
+        <path d="M63 125 L77 125 L70 133 Z" fill="#0284C7" />
+        <ellipse cx="70" cy="68" rx="48" ry="56" fill="url(#blueBalloon)" />
+        <ellipse cx="52" cy="44" rx="10" ry="16" transform="rotate(-24 52 44)" fill="white" fill-opacity="0.6" />
+      </svg>
+    </div>
+
+    <!-- Floating 3D Gold Star Left -->
+    <div class="parallax-el hidden md:block absolute top-[42%] left-8 w-16 animate-pulse-soft" data-speed="0.05">
+      <svg viewBox="0 0 100 100" fill="none">
+        <defs>
+          <linearGradient id="goldStar" x1="0" y1="0" x2="100" y2="100">
+            <stop offset="0%" stop-color="#FFF3B0" />
+            <stop offset="50%" stop-color="#FFD166" />
+            <stop offset="100%" stop-color="#F59E0B" />
+          </linearGradient>
+        </defs>
+        <path d="M50 8 L62 35 L92 39 L70 60 L76 90 L50 75 L24 90 L30 60 L8 39 L38 35 Z" fill="url(#goldStar)" stroke="#FFFBEB" stroke-width="3" stroke-linejoin="round" />
+      </svg>
+    </div>
+
+    <!-- Floating 3D Lavender Cloud Right -->
+    <div class="parallax-el hidden sm:block absolute top-[62%] right-6 w-28 opacity-85 animate-float-slow" data-speed="-0.03">
+      <svg viewBox="0 0 160 100" fill="none">
+        <defs>
+          <linearGradient id="cloudGrad" x1="0" y1="0" x2="0" y2="100">
+            <stop offset="0%" stop-color="#FFFFFF" />
+            <stop offset="100%" stop-color="#E9D8FD" />
+          </linearGradient>
+        </defs>
+        <path d="M40 78 H122 C138 78 150 66 150 51 C150 37 139 26 125 25 C120 11 106 2 90 2 C72 2 57 14 54 31 C36 33 22 47 22 63 C22 72 30 78 40 78 Z" fill="url(#cloudGrad)" />
+      </svg>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       FLOATING TOP ACTION BAR (Music Toggle, Confetti Pop & Quick Customize)
+       ======================================================================== -->
+  <header class="sticky top-3 z-40 px-3 sm:px-6 max-w-5xl mx-auto">
+    <nav class="clay-card px-3 sm:px-5 py-2.5 flex items-center justify-between gap-2">
+      <!-- Brand / Baby Monogram -->
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <span class="w-10 h-10 rounded-2xl clay-pill-pink flex items-center justify-center text-white font-display font-bold text-lg shadow-md group-hover:rotate-6 transition-transform">
+          1st
+        </span>
+        <div class="leading-tight">
+          <span class="font-display font-bold text-sm sm:text-base text-[#362C47] block">Dhaanvi Sri Bhavani</span>
+          <span class="text-[11px] font-semibold text-blush-500 tracking-wide uppercase">Dec 27, 2026</span>
+        </div>
+      </a>
+
+      <!-- Quick Controls -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5">
+        <!-- Load Local Photos for Sandbox Preview -->
+        <label
+          for="previewPhotosInput"
+          title="Select Dhaanvi's 10 JPG photos to preview them right here"
+          class="btn-3d cursor-pointer px-3 py-2 rounded-2xl bg-blush-100 hover:bg-blush-200 text-blush-500 font-display font-semibold text-xs sm:text-sm flex items-center gap-1.5 border border-white shadow-sm"
+        >
+          <span>🖼️</span>
+          <span>Load Photos</span>
+          <input id="previewPhotosInput" type="file" multiple accept="image/*" class="hidden" />
+        </label>
+
+        <!-- Pop Confetti Button -->
+        <button
+          id="confettiBtn"
+          type="button"
+          title="Shower Confetti!"
+          class="btn-3d px-3 py-2 rounded-2xl bg-amber-100 hover:bg-amber-200 text-amber-800 font-display font-semibold text-xs sm:text-sm flex items-center gap-1.5 border border-white shadow-sm"
+        >
+          <span>🎉</span>
+          <span class="hidden sm:inline">Celebrate</span>
+        </button>
+
+        <!-- Music Box Audio Toggle (Defaults to Music On) -->
+        <button
+          id="musicToggleBtn"
+          type="button"
+          aria-pressed="true"
+          class="btn-3d px-3 sm:px-4 py-2 rounded-2xl clay-pill-blue text-white font-display font-semibold text-xs sm:text-sm flex items-center gap-2"
+        >
+          <span id="vinylIcon" class="spin-vinyl inline-flex items-center justify-center w-5 h-5 rounded-full bg-white/25 text-xs">🎵</span>
+          <span id="musicBtnLabel">Music On</span>
+          <span id="eqBars" class="inline-flex items-end gap-0.5 h-4">
+            <span class="eq-bar w-1 bg-white rounded-full"></span>
+            <span class="eq-bar w-1 bg-white rounded-full"></span>
+            <span class="eq-bar w-1 bg-white rounded-full"></span>
+          </span>
+        </button>
+
+        <!-- Host Customize Drawer Trigger -->
+        <button
+          id="openCustomizeBtn"
+          type="button"
+          title="Edit Venue & Time"
+          class="btn-3d p-2 sm:px-3 sm:py-2 rounded-2xl bg-lavenderPop-100 hover:bg-lavenderPop-200 text-[#5B3E96] font-display font-semibold text-xs sm:text-sm flex items-center gap-1.5 border border-white"
+        >
+          <span>✏️</span>
+          <span class="hidden md:inline">Edit Details</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========================================================================
+       MAIN CONTENT CONTAINER
+       ======================================================================== -->
+  <main id="top" class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-24 space-y-16 sm:space-y-24">
+
+    <!-- ======================================================================
+         1. HERO SECTION: "DHAANVI TURNS 1" WITH FEATURED 3D PORTRAIT
+         ====================================================================== -->
+    <section class="relative pt-2 sm:pt-6">
+      <div class="clay-card p-6 sm:p-10 md:p-12 relative overflow-hidden">
+        <!-- Decorative Top Ribbon Glow -->
+        <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[520px] h-48 bg-gradient-to-r from-blush-200/50 via-lavenderPop-200/50 to-skyDream-200/50 blur-3xl pointer-events-none"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center relative z-10">
+          <!-- Left Column: Playful 3D Typography & Event Details -->
+          <div class="lg:col-span-7 text-center lg:text-left space-y-5 order-2 lg:order-1">
+            <!-- 3D Pill Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full clay-pill-gold text-[#4A2E00] font-display font-bold text-xs sm:text-sm tracking-wide uppercase">
+              <span>👑</span>
+              <span>Dhaanvi Turns 1 • 1st Birthday Celebration</span>
+              <span>✨</span>
+            </div>
+
+            <!-- Baby Name in Chunky 3D Display Font -->
+            <h1 class="font-display font-bold text-4xl sm:text-5xl md:text-6xl text-[#362C47] leading-[1.12] text-3d-title">
+              Dhaanvi Sri Bhavani
+            </h1>
+
+            <p class="text-base sm:text-lg text-[#5C4E73] max-w-xl mx-auto lg:mx-0 leading-relaxed">
+              Twelve months of giggles, tiny footsteps, and endless love! Join our family as we celebrate our sweetheart’s magical <strong class="text-blush-500 font-semibold">1st Birthday</strong> party.
+            </p>
+
+            <!-- Event Date, Time & Venue 3D Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2 text-left">
+              <!-- Date & Time Pill Card -->
+              <div class="clay-block-1 rounded-3xl p-4 flex items-start gap-3.5">
+                <div class="w-12 h-12 rounded-2xl bg-white flex items-center justify-center text-2xl shadow-sm shrink-0">
+                  🗓️
+                </div>
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-blush-500">When</p>
+                  <p class="font-display font-bold text-base sm:text-lg text-[#362C47]">Sunday, 27th Dec 2026</p>
+                  <p id="displayTime" class="text-xs sm:text-sm font-medium text-[#6B5B82]">6:30 PM Onwards • Cake Cutting at 7:30 PM</p>
+                </div>
+              </div>
+
+              <!-- Venue Pill Card -->
+              <div class="clay-block-2 rounded-3xl p-4 flex items-start gap-3.5">
+                <div class="w-12 h-12 rounded-2xl bg-white flex items-center justify-center text-2xl shadow-sm shrink-0">
+                  🏰
+                </div>
+                <div class="min-w-0 flex-1">
+                  <p class="text-xs font-bold uppercase tracking-wider text-skyDream-500">Where</p>
+                  <p id="displayVenueName" class="font-display font-bold text-base sm:text-lg text-[#362C47] truncate">Grand Celebration Banquet</p>
+                  <p id="displayVenueAddress" class="text-xs sm:text-sm font-medium text-[#6B5B82] line-clamp-1">Hyderabad • Tap Directions Below</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Primary Call-to-Action Buttons -->
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
+              <a
+                href="#gallery-section"
+                class="btn-3d px-6 py-3.5 rounded-2xl clay-pill-pink text-white font-display font-bold text-base flex items-center gap-2"
+              >
+                <span>📸</span>
+                <span>Explore Photo Gallery</span>
+              </a>
+
+              <a
+                id="mapsDirectionLink"
+                href="https://maps.google.com/?q=Hyderabad"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-3d px-5 py-3.5 rounded-2xl bg-white hover:bg-skyDream-50 text-[#362C47] font-display font-bold text-base flex items-center gap-2 border-2 border-skyDream-200 shadow-sm"
+              >
+                <span>📍</span>
+                <span>View Venue Map</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: 3D Interactive Framed Portrait inside "Dhaanvi Turns 1" -->
+          <div class="lg:col-span-5 order-1 lg:order-2 flex flex-col items-center gap-3">
+            <div id="heroPortraitCard" class="tilt-card relative w-full max-w-[340px] sm:max-w-[375px]">
+              <!-- 3D Floating Crown Badge -->
+              <div class="absolute -top-6 left-1/2 -translate-x-1/2 z-20 w-16 h-16 rounded-full clay-pill-gold flex items-center justify-center text-3xl shadow-lg animate-float-slow">
+                👑
+              </div>
+
+              <!-- 3D Clay Frame -->
+              <div class="p-3.5 sm:p-4 rounded-[2.5rem] bg-gradient-to-br from-blush-200 via-white to-skyDream-200 shadow-2xl border-4 border-white">
+                <div class="relative rounded-[2rem] overflow-hidden aspect-[4/5] bg-gradient-to-b from-blush-50 via-lavenderPop-50 to-skyDream-50">
+                  <img
+                    id="heroPortraitImg"
+                    src="050A7642.jpg"
+                    alt="Dhaanvi Sri Bhavani turning 1"
+                    class="w-full h-full object-cover object-center transition-all duration-500"
+                    onerror="handleHeroImageError(this)"
+                  />
+                  <!-- Soft Bottom Caption Glass Pill -->
+                  <div class="absolute bottom-3 inset-x-3 px-4 py-2.5 rounded-2xl bg-white/90 backdrop-blur-md text-center shadow-sm border border-white">
+                    <p id="heroPortraitCaption" class="font-display font-bold text-sm sm:text-base text-blush-500">
+                      ✨ Dhaanvi Turns 1 • Dec 27, 2026 ✨
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating "1" Toy Block Badge -->
+              <div class="absolute -bottom-4 -right-3 sm:-right-5 z-20 w-16 h-16 rounded-2xl clay-pill-pink flex flex-col items-center justify-center text-white font-display leading-none rotate-6 shadow-xl">
+                <span class="text-2xl font-bold">1</span>
+                <span class="text-[10px] uppercase tracking-wider font-semibold">Year</span>
+              </div>
+
+              <!-- Floating Teddy Bubble -->
+              <div class="absolute -bottom-3 -left-3 sm:-left-5 z-20 w-14 h-14 rounded-full clay-pill-blue flex items-center justify-center text-2xl -rotate-12 shadow-lg animate-float-reverse">
+                🧸
+              </div>
+            </div>
+
+            <!-- Quick Hero Portrait Switcher Pills -->
+            <div class="flex items-center gap-2 pt-2">
+              <button
+                type="button"
+                data-hero-src="050A7642.jpg"
+                data-hero-caption="✨ Dhaanvi Turns 1 • Blossom Princess ✨"
+                class="hero-switch-btn px-3 py-1 rounded-full text-xs font-display font-bold bg-blush-500 text-white shadow-sm transition-all"
+              >
+                🌸 Princess Look
+              </button>
+              <button
+                type="button"
+                data-hero-src="050A7633.jpg"
+                data-hero-caption="❄️ Dhaanvi Turns 1 • Snow Castle Smile ❄️"
+                class="hero-switch-btn px-3 py-1 rounded-full text-xs font-display font-bold bg-white text-[#5C4E73] border border-blush-100 shadow-sm transition-all"
+              >
+                ❄️ Castle Look
+              </button>
+              <button
+                type="button"
+                data-hero-src="050A7684.jpg"
+                data-hero-caption="🪔 Dhaanvi Turns 1 • Festive Charm 🪔"
+                class="hero-switch-btn px-3 py-1 rounded-full text-xs font-display font-bold bg-white text-[#5C4E73] border border-blush-100 shadow-sm transition-all"
+              >
+                🪔 Festive Look
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. LIVE COUNTDOWN TIMER (CHUNKY 3D TOY BLOCKS)
+         ====================================================================== -->
+    <section aria-labelledby="countdown-heading" class="text-center space-y-6">
+      <div class="space-y-2">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-lavenderPop-100 text-[#6D47B8] font-display font-bold text-xs uppercase tracking-widest border border-white">
+          ⏳ Counting Every Second
+        </span>
+        <h2 id="countdown-heading" class="font-display font-bold text-3xl sm:text-4xl text-[#362C47]">
+          The Big Birthday Countdown
+        </h2>
+        <p class="text-sm sm:text-base text-[#6B5B82]">Until we light the first birthday candle on Sunday, Dec 27, 2026</p>
+      </div>
+
+      <div id="countdownGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-3.5 sm:gap-6 max-w-3xl mx-auto">
+        <!-- Days Block -->
+        <div class="tilt-card clay-block-1 rounded-[2rem] p-5 sm:p-6 flex flex-col items-center justify-center">
+          <span id="cd-days" class="font-display font-bold text-4xl sm:text-5xl md:text-6xl text-blush-500 tabular-nums">000</span>
+          <span class="mt-1 font-display font-semibold text-xs sm:text-sm uppercase tracking-wider text-[#6B5B82]">Days</span>
+        </div>
+
+        <!-- Hours Block -->
+        <div class="tilt-card clay-block-2 rounded-[2rem] p-5 sm:p-6 flex flex-col items-center justify-center">
+          <span id="cd-hours" class="font-display font-bold text-4xl sm:text-5xl md:text-6xl text-skyDream-500 tabular-nums">00</span>
+          <span class="mt-1 font-display font-semibold text-xs sm:text-sm uppercase tracking-wider text-[#6B5B82]">Hours</span>
+        </div>
+
+        <!-- Minutes Block -->
+        <div class="tilt-card clay-block-3 rounded-[2rem] p-5 sm:p-6 flex flex-col items-center justify-center">
+          <span id="cd-minutes" class="font-display font-bold text-4xl sm:text-5xl md:text-6xl text-[#7C4DFF] tabular-nums">00</span>
+          <span class="mt-1 font-display font-semibold text-xs sm:text-sm uppercase tracking-wider text-[#6B5B82]">Minutes</span>
+        </div>
+
+        <!-- Seconds Block -->
+        <div class="tilt-card clay-block-4 rounded-[2rem] p-5 sm:p-6 flex flex-col items-center justify-center">
+          <span id="cd-seconds" class="font-display font-bold text-4xl sm:text-5xl md:text-6xl text-amber-500 tabular-nums">00</span>
+          <span class="mt-1 font-display font-semibold text-xs sm:text-sm uppercase tracking-wider text-[#6B5B82]">Seconds</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. INTERACTIVE 3D PHOTO GALLERY ("DHAANVI'S LITTLE WORLD")
+         ====================================================================== -->
+    <section id="gallery-section" aria-labelledby="gallery-heading" class="space-y-8">
+      <div class="text-center space-y-2.5 max-w-2xl mx-auto">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-blush-100 text-blush-500 font-display font-bold text-xs uppercase tracking-widest border border-white">
+          📸 Pre-Birthday Photoshoot
+        </span>
+        <h2 id="gallery-heading" class="font-display font-bold text-3xl sm:text-4xl text-[#362C47]">
+          Dhaanvi’s Little Wonderland
+        </h2>
+        <p class="text-sm sm:text-base text-[#6B5B82]">
+          Tap any memory card to view Dhaanvi’s adorable expressions in full screen!
+        </p>
+
+        <!-- Theme Filter Pills -->
+        <div class="flex flex-wrap items-center justify-center gap-2 pt-3" role="tablist" aria-label="Filter photo memories">
+          <button type="button" data-filter="all" class="filter-pill active-filter btn-3d px-4 py-2 rounded-full font-display font-semibold text-xs sm:text-sm clay-pill-pink text-white">
+            All Memories (10)
+          </button>
+          <button type="button" data-filter="princess" class="filter-pill btn-3d px-4 py-2 rounded-full font-display font-semibold text-xs sm:text-sm bg-white text-[#5C4E73] border border-blush-100">
+            👑 Fairy Tale
+          </button>
+          <button type="button" data-filter="traditional" class="filter-pill btn-3d px-4 py-2 rounded-full font-display font-semibold text-xs sm:text-sm bg-white text-[#5C4E73] border border-blush-100">
+            🪔 Festive Cutie
+          </button>
+          <button type="button" data-filter="playful" class="filter-pill btn-3d px-4 py-2 rounded-full font-display font-semibold text-xs sm:text-sm bg-white text-[#5C4E73] border border-blush-100">
+            🎹 Little Maestro & Chef
+          </button>
+        </div>
+
+        <!-- Subtle Preview Helper Banner -->
+        <p id="previewNoticeBanner" class="text-xs text-[#8C7CA3] pt-1">
+          Previewing in browser? Tap <strong class="text-blush-500">🖼️ Load Photos</strong> at the top to select Dhaanvi’s 10 JPG files, or deploy with the photos in the same folder for automatic loading.
+        </p>
+      </div>
+
+      <!-- 3D Polaroid Scrapbook Grid (All 10 Uploaded Photos) -->
+      <div id="photoGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+        <!-- Photo cards injected dynamically from the 10-photo dataset -->
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. CELEBRATION SCHEDULE & FUN HIGHLIGHTS
+         ====================================================================== -->
+    <section aria-labelledby="schedule-heading" class="clay-card p-6 sm:p-10">
+      <div class="text-center space-y-2 mb-8">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-skyDream-100 text-skyDream-500 font-display font-bold text-xs uppercase tracking-widest border border-white">
+          🎈 Party Timeline
+        </span>
+        <h2 id="schedule-heading" class="font-display font-bold text-3xl sm:text-4xl text-[#362C47]">
+          Magical Moments Ahead
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="clay-block-1 rounded-3xl p-6 text-center space-y-2.5">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-white flex items-center justify-center text-3xl shadow-sm">🎀</div>
+          <p class="font-display font-bold text-xs uppercase tracking-wider text-blush-500">6:30 PM</p>
+          <h3 class="font-display font-bold text-xl text-[#362C47]">Warm Welcome & Games</h3>
+          <p class="text-sm text-[#5C4E73]">Arrive early for fun photo booths, balloon art, and playful activities for kids and family.</p>
+        </div>
+
+        <div class="clay-block-4 rounded-3xl p-6 text-center space-y-2.5">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-white flex items-center justify-center text-3xl shadow-sm">🎂</div>
+          <p class="font-display font-bold text-xs uppercase tracking-wider text-amber-600">7:30 PM</p>
+          <h3 class="font-display font-bold text-xl text-[#362C47]">First Birthday Cake Smash</h3>
+          <p class="text-sm text-[#5C4E73]">Gather around as Dhaanvi makes her very first birthday wish and blows out candle number ONE!</p>
+        </div>
+
+        <div class="clay-block-2 rounded-3xl p-6 text-center space-y-2.5">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-white flex items-center justify-center text-3xl shadow-sm">🍽️</div>
+          <p class="font-display font-bold text-xs uppercase tracking-wider text-skyDream-500">8:15 PM</p>
+          <h3 class="font-display font-bold text-xl text-[#362C47]">Grand Feast & Celebrations</h3>
+          <p class="text-sm text-[#5C4E73]">Enjoy a delicious celebratory dinner, music, and shower our little angel with your love.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. FOOTER & SHARE INVITATION BAR
+         ====================================================================== -->
+    <footer class="text-center space-y-4 pt-4">
+      <div class="clay-card p-6 sm:p-8 max-w-2xl mx-auto space-y-4">
+        <p class="font-display font-bold text-2xl text-[#362C47]">
+          With Love & Warm Invitations
+        </p>
+        <p class="text-sm sm:text-base text-[#5C4E73]">
+          We can’t wait to celebrate <strong class="text-blush-500">Dhaanvi Sri Bhavani’s 1st Birthday</strong> with you on <strong>Sunday, December 27, 2026</strong>!
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
+          <button
+            id="copyLinkBtn"
+            type="button"
+            class="btn-3d px-5 py-2.5 rounded-2xl clay-pill-blue text-white font-display font-semibold text-sm flex items-center gap-2"
+          >
+            <span>🔗</span>
+            <span>Copy Invitation Link</span>
+          </button>
+          <button
+            id="footerConfettiBtn"
+            type="button"
+            class="btn-3d px-5 py-2.5 rounded-2xl clay-pill-gold text-[#4A2E00] font-display font-semibold text-sm flex items-center gap-2"
+          >
+            <span>🎈</span>
+            <span>Pop Birthday Balloons</span>
+          </button>
+        </div>
+      </div>
+      <p class="text-xs text-[#8C7CA3] font-medium">
+        Made with love for Dhaanvi Sri Bhavani’s 1st Birthday • Dec 27, 2026
+      </p>
+    </footer>
+  </main>
+
+  <!-- ========================================================================
+       FULL-SCREEN PHOTO LIGHTBOX MODAL
+       ======================================================================== -->
+  <div
+    id="lightboxModal"
+    class="fixed inset-0 z-50 hidden bg-[#231934]/85 backdrop-blur-md p-4 sm:p-8 flex items-center justify-center"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Photo Viewer"
+  >
+    <div class="relative max-w-3xl w-full bg-white rounded-[2rem] p-3 sm:p-5 shadow-2xl border-4 border-blush-100 space-y-3">
+      <div class="flex items-center justify-between px-2">
+        <div>
+          <span id="lbCategory" class="text-xs font-display font-bold uppercase tracking-wider text-blush-500">Memory</span>
+          <h3 id="lbTitle" class="font-display font-bold text-lg sm:text-xl text-[#362C47]">Dhaanvi's Photo</h3>
+        </div>
+        <button
+          id="closeLightboxBtn"
+          type="button"
+          aria-label="Close photo viewer"
+          class="w-10 h-10 rounded-full bg-blush-100 hover:bg-blush-200 text-blush-500 font-bold text-xl flex items-center justify-center transition-colors"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div class="relative rounded-2xl overflow-hidden bg-blush-50 flex items-center justify-center max-h-[68vh]">
+        <img id="lbImage" src="" alt="" class="max-h-[68vh] w-auto object-contain rounded-xl" />
+
+        <!-- Previous / Next Controls -->
+        <button
+          id="lbPrevBtn"
+          type="button"
+          aria-label="Previous photo"
+          class="absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/90 hover:bg-white text-[#362C47] font-bold shadow-lg flex items-center justify-center"
+        >
+          ‹
+        </button>
+        <button
+          id="lbNextBtn"
+          type="button"
+          aria-label="Next photo"
+          class="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/90 hover:bg-white text-[#362C47] font-bold shadow-lg flex items-center justify-center"
+        >
+          ›
+        </button>
+      </div>
+
+      <p id="lbCaption" class="text-center text-sm text-[#5C4E73] font-medium px-2 pb-1"></p>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       HOST QUICK-CUSTOMIZE DRAWER (Venue, Time, Maps Link & Custom Song)
+       ======================================================================== -->
+  <div
+    id="customizeModal"
+    class="fixed inset-0 z-50 hidden bg-[#231934]/75 backdrop-blur-sm p-4 flex items-center justify-center"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="customizeTitle"
+  >
+    <div class="bg-white rounded-[2rem] max-w-lg w-full p-6 sm:p-7 shadow-2xl border-4 border-lavenderPop-100 space-y-4 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 id="customizeTitle" class="font-display font-bold text-xl sm:text-2xl text-[#362C47]">Customize Invitation Details</h3>
+          <p class="text-xs text-[#6B5B82]">Update venue, timing, Google Maps link, or upload a custom MP3 song.</p>
+        </div>
+        <button id="closeCustomizeBtn" type="button" class="w-9 h-9 rounded-full bg-lavenderPop-100 text-[#5B3E96] font-bold">✕</button>
+      </div>
+
+      <form id="customizeForm" class="space-y-3.5">
+        <div>
+          <label class="block font-display font-semibold text-xs uppercase tracking-wider text-[#5C4E73] mb-1">Party Timing</label>
+          <input id="inputTime" type="text" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-lavenderPop-100 text-sm font-medium" value="6:30 PM Onwards • Cake Cutting at 7:30 PM" />
+        </div>
+
+        <div>
+          <label class="block font-display font-semibold text-xs uppercase tracking-wider text-[#5C4E73] mb-1">Venue Name</label>
+          <input id="inputVenueName" type="text" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-lavenderPop-100 text-sm font-medium" value="Grand Celebration Banquet" />
+        </div>
+
+        <div>
+          <label class="block font-display font-semibold text-xs uppercase tracking-wider text-[#5C4E73] mb-1">Venue Area / City</label>
+          <input id="inputVenueAddress" type="text" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-lavenderPop-100 text-sm font-medium" value="Hyderabad • Tap Directions Below" />
+        </div>
+
+        <div>
+          <label class="block font-display font-semibold text-xs uppercase tracking-wider text-[#5C4E73] mb-1">Google Maps Link</label>
+          <input id="inputMapsUrl" type="url" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-lavenderPop-100 text-sm font-medium" value="https://maps.google.com/?q=Hyderabad" />
+        </div>
+
+        <div>
+          <label class="block font-display font-semibold text-xs uppercase tracking-wider text-[#5C4E73] mb-1">Optional Custom Background Song (.MP3 / .WAV)</label>
+          <input id="inputAudioFile" type="file" accept="audio/*" class="w-full text-xs text-[#5C4E73] file:mr-3 file:py-2 file:px-3.5 file:rounded-xl file:border-0 file:font-display file:font-semibold file:bg-blush-100 file:text-blush-500 hover:file:bg-blush-200" />
+          <p class="text-[11px] text-[#8C7CA3] mt-1">By default, a built-in gentle birthday music-box lullaby plays automatically!</p>
+        </div>
+
+        <div class="pt-2 flex justify-end gap-2.5">
+          <button type="button" id="cancelCustomizeBtn" class="px-4 py-2.5 rounded-xl bg-gray-100 text-gray-700 font-display font-semibold text-sm">Cancel</button>
+          <button type="submit" class="btn-3d px-5 py-2.5 rounded-xl clay-pill-pink text-white font-display font-bold text-sm">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       TOAST NOTIFICATION MESSAGE BOX (Replaces alert())
+       ======================================================================== -->
+  <div
+    id="toastBox"
+    class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300"
+  >
+    <div class="px-5 py-3 rounded-2xl bg-[#362C47] text-white font-display font-semibold text-sm shadow-xl flex items-center gap-2.5">
+      <span id="toastIcon">✨</span>
+      <span id="toastText">Saved!</span>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       JAVASCRIPT: 3D PARALLAX, COUNTDOWN, GALLERY, WEB AUDIO LULLABY & RSVP
+       ======================================================================== -->
+  <script>
+    /**
+     * 1. PHOTO GALLERY DATASET (All 10 Uploaded Photos of Dhaanvi Sri Bhavani)
+     *    Maps exact relative filenames for deployment + supports live local file URLs for sandbox preview.
+     */
+    const DHAANVI_PHOTOS = [
+      {
+        filename: '050A7633.jpg',
+        src: '050A7633.jpg',
+        title: 'Little Snow Castle Princess',
+        category: 'princess',
+        badge: '❄️ Winter Fairy Tale',
+        caption: 'Smiling bright with a peacock feather in front of her snowy castle!'
+      },
+      {
+        filename: '050A7642.jpg',
+        src: '050A7642.jpg',
+        title: 'Blossom Fairy in Pink Tulle',
+        category: 'princess',
+        badge: '🌸 Blossom Queen',
+        caption: 'Sitting pretty in her golden cage chair surrounded by roses.'
+      },
+      {
+        filename: '050A7657.jpg',
+        src: '050A7657.jpg',
+        title: 'Royal Wonderland Giggles',
+        category: 'princess',
+        badge: '🐇 Wonderland Cutie',
+        caption: 'All smiles in her pastel pink frock with her bunny friend.'
+      },
+      {
+        filename: '050A7684.jpg',
+        src: '050A7684.jpg',
+        title: 'Traditional Festive Charm',
+        category: 'traditional',
+        badge: '🪔 Little Pattu Pavadai',
+        caption: 'Radiating joy in her red & green traditional silk outfit.'
+      },
+      {
+        filename: '050A7812.jpg',
+        src: '050A7812.jpg',
+        title: 'Tiny Piano Maestro',
+        category: 'playful',
+        badge: '🎹 Musical Prodigy',
+        caption: 'Composing her very first birthday symphony on the white grand piano!'
+      },
+      {
+        filename: '050A7832.jpg',
+        src: '050A7832.jpg',
+        title: 'Encore Smile at the Piano',
+        category: 'playful',
+        badge: '🎶 Sweet Melody',
+        caption: 'Looking up with the sweetest smile between piano notes.'
+      },
+      {
+        filename: '050A7880.jpg',
+        src: '050A7880.jpg',
+        title: 'Pastel Nursery Dreamer',
+        category: 'princess',
+        badge: '🧸 Sweetest Angel',
+        caption: 'Playing happily in her pastel pink dungarees.'
+      },
+      {
+        filename: '050A7904.jpg',
+        src: '050A7904.jpg',
+        title: 'Sunshine & Little Crib',
+        category: 'princess',
+        badge: '☁️ Cloud Nine',
+        caption: 'Bright eyes and endless curiosity in her dreamy blue & pink room.'
+      },
+      {
+        filename: '050A7950.jpg',
+        src: '050A7950.jpg',
+        title: 'Junior Master Chef Dhaanvi',
+        category: 'playful',
+        badge: '👩‍🍳 Little Chef',
+        caption: 'Ready to whip up some birthday magic in her tiny apron!'
+      },
+      {
+        filename: '050A7970.jpg',
+        src: '050A7970.jpg',
+        title: 'Taste-Testing the Birthday Treat',
+        category: 'playful',
+        badge: '🥕 Yummy Fun',
+        caption: 'Checking if the kitchen treats pass her royal taste test!'
+      }
+    ];
+
+    // Map of filename -> resolved URL (starts with exact relative filename; updated if user loads local files in preview)
+    const PHOTO_URL_MAP = {};
+    DHAANVI_PHOTOS.forEach((p) => {
+      PHOTO_URL_MAP[p.filename] = p.filename;
+    });
+
+    let activeHeroFilename = '050A7642.jpg';
+
+    /**
+     * Styled Illustrated SVG Data-URI Fallback (Shown only in isolated sandbox preview before photos are loaded)
+     */
+    function createIllustratedFallback(title, badge) {
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="600" height="500" viewBox="0 0 600 500">
+          <defs>
+            <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FFE4EE"/>
+              <stop offset="50%" stop-color="#EFE8FF"/>
+              <stop offset="100%" stop-color="#DFF2FE"/>
+            </linearGradient>
+          </defs>
+          <rect width="600" height="500" fill="url(#bg)"/>
+          <circle cx="300" cy="185" r="76" fill="#FFFFFF" opacity="0.9"/>
+          <text x="300" y="205" font-size="68" text-anchor="middle">👑</text>
+          <text x="300" y="305" font-family="sans-serif" font-weight="700" font-size="24" fill="#362C47" text-anchor="middle">${title}</text>
+          <text x="300" y="340" font-family="sans-serif" font-weight="600" font-size="16" fill="#F43B80" text-anchor="middle">${badge}</text>
+          <text x="300" y="392" font-family="sans-serif" font-size="14" fill="#6B5B82" text-anchor="middle">Click "Load Photos" above to preview local JPGs</text>
+        </svg>
+      `;
+      return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    function handleHeroImageError(imgEl) {
+      imgEl.onerror = null;
+      imgEl.src = createIllustratedFallback('Dhaanvi Sri Bhavani', 'Turns ONE • Dec 27, 2026');
+    }
+
+    // Handle Multi-File Local Photo Loader for Sandbox Preview
+    document.getElementById('previewPhotosInput').addEventListener('change', (e) => {
+      const files = Array.from(e.target.files || []);
+      if (!files.length) return;
+
+      let matchedCount = 0;
+      const unmatchedFiles = [];
+
+      files.forEach((file) => {
+        const blobUrl = URL.createObjectURL(file);
+        const exactMatch = DHAANVI_PHOTOS.find(
+          (p) => p.filename.toLowerCase() === file.name.toLowerCase()
+        );
+        if (exactMatch) {
+          exactMatch.src = blobUrl;
+          PHOTO_URL_MAP[exactMatch.filename] = blobUrl;
+          matchedCount++;
+        } else {
+          unmatchedFiles.push(blobUrl);
+        }
+      });
+
+      // If user uploaded renamed files, map remaining files sequentially into gallery slots
+      if (unmatchedFiles.length > 0) {
+        let uIdx = 0;
+        DHAANVI_PHOTOS.forEach((p) => {
+          if (p.src === p.filename && uIdx < unmatchedFiles.length) {
+            p.src = unmatchedFiles[uIdx];
+            PHOTO_URL_MAP[p.filename] = unmatchedFiles[uIdx];
+            uIdx++;
+            matchedCount++;
+          }
+        });
+      }
+
+      // Refresh Hero Portrait & Gallery
+      const heroImg = document.getElementById('heroPortraitImg');
+      heroImg.onerror = () => handleHeroImageError(heroImg);
+      heroImg.src = PHOTO_URL_MAP[activeHeroFilename] || DHAANVI_PHOTOS[1].src;
+
+      renderGallery();
+      const banner = document.getElementById('previewNoticeBanner');
+      if (banner) {
+        banner.textContent = `Showing ${matchedCount} loaded photo(s) of Dhaanvi!`;
+      }
+      launchConfetti();
+      showToast(`Loaded ${matchedCount} photo(s) into preview!`, '📸');
+    });
+
+    // Hero Portrait Switcher Pills ("Dhaanvi Turns 1" section)
+    document.querySelectorAll('.hero-switch-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeHeroFilename = btn.dataset.heroSrc;
+        const heroImg = document.getElementById('heroPortraitImg');
+        heroImg.onerror = () => handleHeroImageError(heroImg);
+        heroImg.src = PHOTO_URL_MAP[activeHeroFilename] || activeHeroFilename;
+        document.getElementById('heroPortraitCaption').textContent = btn.dataset.heroCaption;
+
+        document.querySelectorAll('.hero-switch-btn').forEach((b) => {
+          b.classList.remove('bg-blush-500', 'text-white');
+          b.classList.add('bg-white', 'text-[#5C4E73]', 'border', 'border-blush-100');
+        });
+        btn.classList.remove('bg-white', 'text-[#5C4E73]', 'border', 'border-blush-100');
+        btn.classList.add('bg-blush-500', 'text-white');
+      });
+    });
+
+    /**
+     * 2. TOAST HELPER (Non-blocking UI notification)
+     */
+    let toastTimeout;
+    function showToast(message, icon = '✨') {
+      const box = document.getElementById('toastBox');
+      document.getElementById('toastText').textContent = message;
+      document.getElementById('toastIcon').textContent = icon;
+      box.classList.remove('opacity-0', 'translate-y-4');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        box.classList.add('opacity-0', 'translate-y-4');
+      }, 3200);
+    }
+
+    /**
+     * 3. CONFETTI CELEBRATION HELPER
+     */
+    function launchConfetti() {
+      if (typeof confetti !== 'function') return;
+      const colors = ['#FF639E', '#38BDF8', '#FFD166', '#A37BFF', '#FF98C0'];
+      confetti({
+        particleCount: 75,
+        spread: 75,
+        origin: { y: 0.65 },
+        colors
+      });
+    }
+
+    document.getElementById('confettiBtn').addEventListener('click', () => {
+      launchConfetti();
+      showToast('Happy 1st Birthday, Dhaanvi!', '🎉');
+    });
+    document.getElementById('footerConfettiBtn').addEventListener('click', () => {
+      launchConfetti();
+      showToast('Balloons & confetti for Dhaanvi!', '🎈');
+    });
+
+    /**
+     * 4. LIVE COUNTDOWN TO SUNDAY, DECEMBER 27, 2026 (6:30 PM IST)
+     */
+    const TARGET_DATE = new Date('2026-12-27T18:30:00+05:30').getTime();
+
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = TARGET_DATE - now;
+
+      if (diff <= 0) {
+        document.getElementById('cd-days').textContent = '00';
+        document.getElementById('cd-hours').textContent = '00';
+        document.getElementById('cd-minutes').textContent = '00';
+        document.getElementById('cd-seconds').textContent = '00';
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / 1000 / 60) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
+      document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    /**
+     * 5. RENDER PHOTO GALLERY & LIGHTBOX VIEWER
+     */
+    const photoGrid = document.getElementById('photoGrid');
+    let currentFilter = 'all';
+    let currentLightboxIndex = 0;
+
+    function getFilteredPhotos() {
+      if (currentFilter === 'all') return DHAANVI_PHOTOS;
+      return DHAANVI_PHOTOS.filter((p) => p.category === currentFilter);
+    }
+
+    function renderGallery() {
+      const list = getFilteredPhotos();
+      photoGrid.innerHTML = '';
+
+      list.forEach((photo, idx) => {
+        const tiltDeg = idx % 2 === 0 ? 'hover:-rotate-1' : 'hover:rotate-1';
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.className = `tilt-card ${tiltDeg} text-left bg-white p-3.5 pb-5 rounded-[2rem] shadow-xl border-2 border-white flex flex-col gap-3 group focus:outline-none focus:ring-4 focus:ring-blush-200`;
+        const fallbackUri = createIllustratedFallback(photo.title, photo.badge);
+        card.innerHTML = `
+          <div class="relative w-full aspect-[4/3] rounded-[1.5rem] overflow-hidden bg-blush-50">
+            <img
+              src="${photo.src}"
+              alt="${photo.title}"
+              loading="lazy"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+              onerror="this.onerror=null; this.src='${fallbackUri}'"
+            />
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/90 backdrop-blur-sm text-xs font-display font-bold text-[#362C47] shadow-sm">
+              ${photo.badge}
+            </span>
+          </div>
+          <div class="px-1.5 space-y-1">
+            <h3 class="font-display font-bold text-lg text-[#362C47] group-hover:text-blush-500 transition-colors">
+              ${photo.title}
+            </h3>
+            <p class="text-xs sm:text-sm text-[#6B5B82] line-clamp-2">
+              ${photo.caption}
+            </p>
+          </div>
+        `;
+        card.addEventListener('click', () => openLightbox(idx));
+        photoGrid.appendChild(card);
+      });
+    }
+
+    // Filter Buttons
+    document.querySelectorAll('.filter-pill').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        currentFilter = btn.dataset.filter;
+        document.querySelectorAll('.filter-pill').forEach((b) => {
+          b.classList.remove('clay-pill-pink', 'text-white');
+          b.classList.add('bg-white', 'text-[#5C4E73]');
+        });
+        btn.classList.remove('bg-white', 'text-[#5C4E73]');
+        btn.classList.add('clay-pill-pink', 'text-white');
+        renderGallery();
+      });
+    });
+
+    // Lightbox Controls
+    const lightboxModal = document.getElementById('lightboxModal');
+    function openLightbox(index) {
+      const list = getFilteredPhotos();
+      currentLightboxIndex = (index + list.length) % list.length;
+      const item = list[currentLightboxIndex];
+      const lbImg = document.getElementById('lbImage');
+      lbImg.onerror = () => {
+        lbImg.onerror = null;
+        lbImg.src = createIllustratedFallback(item.title, item.badge);
+      };
+      lbImg.src = item.src;
+      lbImg.alt = item.title;
+      document.getElementById('lbTitle').textContent = item.title;
+      document.getElementById('lbCategory').textContent = item.badge;
+      document.getElementById('lbCaption').textContent = item.caption;
+      lightboxModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightboxModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('closeLightboxBtn').addEventListener('click', closeLightbox);
+    document.getElementById('lbPrevBtn').addEventListener('click', () => openLightbox(currentLightboxIndex - 1));
+    document.getElementById('lbNextBtn').addEventListener('click', () => openLightbox(currentLightboxIndex + 1));
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) closeLightbox();
+    });
+
+    renderGallery();
+
+    /**
+     * 6. WEB AUDIO API MUSIC-BOX LULLABY SYNTHESIZER (AUTOPLAY BY DEFAULT)
+     *    Starts immediately on load AND unlocks automatically on first user gesture
+     */
+    let audioCtx = null;
+    let isPlayingMusic = true;
+    let userMutedMusic = false;
+    let isSchedulerRunning = false;
+    let melodyTimer = null;
+    let noteStep = 0;
+    let customAudioEl = null;
+
+    // Gentle Music-Box Notes (Frequency in Hz, Duration in beats)
+    const BIRTHDAY_MELODY = [
+      // "Happy Birthday to You"
+      { f: 261.63, d: 0.75 }, { f: 261.63, d: 0.25 }, { f: 293.66, d: 1.0 }, { f: 261.63, d: 1.0 }, { f: 349.23, d: 1.0 }, { f: 329.63, d: 2.0 },
+      // "Happy Birthday to You"
+      { f: 261.63, d: 0.75 }, { f: 261.63, d: 0.25 }, { f: 293.66, d: 1.0 }, { f: 261.63, d: 1.0 }, { f: 392.00, d: 1.0 }, { f: 349.23, d: 2.0 },
+      // "Happy Birthday Dear Dhaanvi"
+      { f: 261.63, d: 0.75 }, { f: 261.63, d: 0.25 }, { f: 523.25, d: 1.0 }, { f: 440.00, d: 1.0 }, { f: 349.23, d: 1.0 }, { f: 329.63, d: 1.0 }, { f: 293.66, d: 2.0 },
+      // "Happy Birthday to You"
+      { f: 466.16, d: 0.75 }, { f: 466.16, d: 0.25 }, { f: 440.00, d: 1.0 }, { f: 349.23, d: 1.0 }, { f: 392.00, d: 1.0 }, { f: 349.23, d: 2.4 }
+    ];
+
+    function playChimeNote(freq, durationSec) {
+      if (!audioCtx || audioCtx.state !== 'running') return;
+      const now = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      const harmonic = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+
+      // Bell-like music box timbre
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, now);
+
+      harmonic.type = 'triangle';
+      harmonic.frequency.setValueAtTime(freq * 2, now);
+
+      const harmonicGain = audioCtx.createGain();
+      harmonicGain.gain.setValueAtTime(0.06, now);
+
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.exponentialRampToValueAtTime(0.16, now + 0.03);
+      gain.gain.exponentialRampToValueAtTime(0.0008, now + durationSec + 0.45);
+
+      osc.connect(gain);
+      harmonic.connect(harmonicGain);
+      harmonicGain.connect(gain);
+      gain.connect(audioCtx.destination);
+
+      osc.start(now);
+      harmonic.start(now);
+      osc.stop(now + durationSec + 0.5);
+      harmonic.stop(now + durationSec + 0.5);
+    }
+
+    function scheduleNextNote() {
+      if (!isPlayingMusic || userMutedMusic) {
+        isSchedulerRunning = false;
+        return;
+      }
+      isSchedulerRunning = true;
+      const note = BIRTHDAY_MELODY[noteStep % BIRTHDAY_MELODY.length];
+      const tempoMs = 460;
+      const durationMs = note.d * tempoMs;
+
+      if (audioCtx && audioCtx.state === 'running') {
+        playChimeNote(note.f, note.d * 0.46);
+        noteStep++;
+      }
+      melodyTimer = setTimeout(scheduleNextNote, durationMs);
+    }
+
+    function updateMusicUI(playing) {
+      const btn = document.getElementById('musicToggleBtn');
+      const label = document.getElementById('musicBtnLabel');
+      const vinyl = document.getElementById('vinylIcon');
+      const eq = document.getElementById('eqBars');
+
+      btn.setAttribute('aria-pressed', String(playing));
+      if (playing) {
+        label.textContent = 'Music On';
+        vinyl.classList.add('spin-vinyl');
+        eq.classList.remove('hidden');
+        eq.classList.add('inline-flex');
+      } else {
+        label.textContent = 'Music Off';
+        vinyl.classList.remove('spin-vinyl');
+        eq.classList.add('hidden');
+        eq.classList.remove('inline-flex');
+      }
+    }
+
+    function startDefaultMusic() {
+      if (userMutedMusic) return;
+
+      if (customAudioEl) {
+        customAudioEl.play().then(() => {
+          isPlayingMusic = true;
+          updateMusicUI(true);
+        }).catch(() => {});
+        return;
+      }
+
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AudioContextClass();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume().catch(() => {});
+      }
+
+      isPlayingMusic = true;
+      updateMusicUI(true);
+      if (!isSchedulerRunning) {
+        scheduleNextNote();
+      }
+    }
+
+    function toggleMusic(e) {
+      if (e) e.stopPropagation();
+
+      if (customAudioEl) {
+        if (customAudioEl.paused) {
+          userMutedMusic = false;
+          customAudioEl.play();
+          isPlayingMusic = true;
+        } else {
+          userMutedMusic = true;
+          customAudioEl.pause();
+          isPlayingMusic = false;
+        }
+        updateMusicUI(isPlayingMusic);
+        return;
+      }
+
+      if (!isPlayingMusic || userMutedMusic) {
+        userMutedMusic = false;
+        startDefaultMusic();
+        showToast('Birthday music box playing', '🎵');
+      } else {
+        userMutedMusic = true;
+        isPlayingMusic = false;
+        isSchedulerRunning = false;
+        clearTimeout(melodyTimer);
+        updateMusicUI(false);
+        showToast('Music muted', '🔇');
+      }
+    }
+
+    document.getElementById('musicToggleBtn').addEventListener('click', toggleMusic);
+
+    // Attempt immediate autoplay on load AND unlock seamlessly on first user gesture
+    startDefaultMusic();
+    ['pointerdown', 'click', 'touchstart', 'keydown'].forEach((evtName) => {
+      window.addEventListener(
+        evtName,
+        () => {
+          if (!userMutedMusic) {
+            startDefaultMusic();
+          }
+        },
+        { once: true, passive: true }
+      );
+    });
+
+    /**
+     * 7. HOST CUSTOMIZE SETTINGS (Venue, Time, Maps Link & Custom Audio)
+     */
+    const SETTINGS_KEY = 'dhaanvi_1st_bday_settings_v2';
+    let eventSettings = {
+      time: '6:30 PM Onwards • Cake Cutting at 7:30 PM',
+      venueName: 'Grand Celebration Banquet',
+      venueAddress: 'Hyderabad • Tap Directions Below',
+      mapsUrl: 'https://maps.google.com/?q=Hyderabad'
+    };
+
+    function applySettings() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(SETTINGS_KEY));
+        if (saved) eventSettings = { ...eventSettings, ...saved };
+      } catch {}
+
+      document.getElementById('displayTime').textContent = eventSettings.time;
+      document.getElementById('displayVenueName').textContent = eventSettings.venueName;
+      document.getElementById('displayVenueAddress').textContent = eventSettings.venueAddress;
+      document.getElementById('mapsDirectionLink').href = eventSettings.mapsUrl || 'https://maps.google.com/?q=Hyderabad';
+
+      document.getElementById('inputTime').value = eventSettings.time;
+      document.getElementById('inputVenueName').value = eventSettings.venueName;
+      document.getElementById('inputVenueAddress').value = eventSettings.venueAddress;
+      document.getElementById('inputMapsUrl').value = eventSettings.mapsUrl;
+    }
+
+    // Customize Modal Open/Close
+    const customizeModal = document.getElementById('customizeModal');
+    document.getElementById('openCustomizeBtn').addEventListener('click', () => {
+      customizeModal.classList.remove('hidden');
+    });
+    const closeCustomize = () => customizeModal.classList.add('hidden');
+    document.getElementById('closeCustomizeBtn').addEventListener('click', closeCustomize);
+    document.getElementById('cancelCustomizeBtn').addEventListener('click', closeCustomize);
+
+    document.getElementById('customizeForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      eventSettings = {
+        time: document.getElementById('inputTime').value.trim() || eventSettings.time,
+        venueName: document.getElementById('inputVenueName').value.trim() || eventSettings.venueName,
+        venueAddress: document.getElementById('inputVenueAddress').value.trim() || eventSettings.venueAddress,
+        mapsUrl: document.getElementById('inputMapsUrl').value.trim() || eventSettings.mapsUrl
+      };
+      try {
+        localStorage.setItem(SETTINGS_KEY, JSON.stringify(eventSettings));
+      } catch {}
+
+      // Handle optional custom audio upload
+      const fileInput = document.getElementById('inputAudioFile');
+      if (fileInput.files && fileInput.files[0]) {
+        clearTimeout(melodyTimer);
+        isSchedulerRunning = false;
+        const url = URL.createObjectURL(fileInput.files[0]);
+        customAudioEl = new Audio(url);
+        customAudioEl.loop = true;
+        userMutedMusic = false;
+        customAudioEl.play();
+        isPlayingMusic = true;
+        updateMusicUI(true);
+      }
+
+      applySettings();
+      closeCustomize();
+      showToast('Invitation details updated!', '✏️');
+    });
+
+    // Copy Invitation Link
+    document.getElementById('copyLinkBtn').addEventListener('click', () => {
+      const dummy = document.createElement('input');
+      dummy.value = window.location.href;
+      document.body.appendChild(dummy);
+      dummy.select();
+      document.execCommand('copy');
+      document.body.removeChild(dummy);
+      showToast('Invitation link copied! Ready to share.', '🔗');
+    });
+
+    /**
+     * 8. SUBTLE 3D PARALLAX & PORTRAIT POINTER TILT
+     */
+    window.addEventListener('mousemove', (e) => {
+      const x = (e.clientX / window.innerWidth - 0.5) * 2;
+      const y = (e.clientY / window.innerHeight - 0.5) * 2;
+
+      document.querySelectorAll('.parallax-el').forEach((el) => {
+        const speed = parseFloat(el.dataset.speed || '0.03');
+        el.style.transform = `translate3d(${x * speed * 450}px, ${y * speed * 450}px, 0)`;
+      });
+    });
+
+    // Initialize state on load
+    window.addEventListener('DOMContentLoaded', () => {
+      applySettings();
+      startDefaultMusic();
+    });
+  </script>
+</body>
+</html>
