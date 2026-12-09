@@ -57,6 +57,104 @@
       line-height: 1.6;
     }
 
+    body.locked {
+      overflow: hidden;
+    }
+
+    /* Welcome Envelope Splash Overlay (Unlocks Audio on Entry) */
+    .welcome-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255, 93, 162, 0.35), transparent 45%),
+        radial-gradient(circle at 80% 80%, rgba(157, 78, 221, 0.4), transparent 50%),
+        linear-gradient(160deg, #10051D 0%, #240E3D 100%);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+      cursor: pointer;
+    }
+
+    .welcome-overlay.opened {
+      opacity: 0;
+      transform: scale(1.06);
+      pointer-events: none;
+    }
+
+    .welcome-card {
+      max-width: 400px;
+      width: 100%;
+      text-align: center;
+      padding: 36px 26px;
+      border-radius: 30px;
+      background: rgba(29, 12, 50, 0.85);
+      border: 1.5px solid rgba(255, 209, 102, 0.5);
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.7), 0 0 40px rgba(255, 93, 162, 0.25);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .welcome-crown {
+      font-size: 2.6rem;
+      margin-bottom: 10px;
+      animation: floatCrown 2.4s ease-in-out infinite;
+    }
+
+    @keyframes floatCrown {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .welcome-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--gold-primary);
+      margin-bottom: 8px;
+    }
+
+    .welcome-card h2 {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(1.55rem, 6vw, 2.1rem);
+      line-height: 1.25;
+      background: linear-gradient(135deg, #FFF0B3 0%, #FFD166 50%, #FF7EB6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+
+    .welcome-card p {
+      font-size: 0.94rem;
+      color: var(--text-soft);
+      margin-bottom: 24px;
+    }
+
+    .open-invite-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border: none;
+      cursor: pointer;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: #1A0829;
+      background: linear-gradient(135deg, #FFE28A, #FFB703);
+      padding: 14px 28px;
+      border-radius: 999px;
+      box-shadow: 0 10px 28px rgba(255, 183, 3, 0.45);
+      transition: transform 0.2s ease;
+    }
+
+    .open-invite-btn:active {
+      transform: scale(0.96);
+    }
+
     /* Animated Confetti & Starfield Canvas */
     #celebrationCanvas {
       position: fixed;
@@ -331,6 +429,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center 70%;
       display: block;
     }
 
@@ -808,7 +907,20 @@
     }
   </style>
 </head>
-<body>
+<body class="locked">
+
+  <!-- Welcome Invitation Splash (Single Tap Opens Invite + Starts Music) -->
+  <div id="welcomeOverlay" class="welcome-overlay" role="button" tabindex="0" aria-label="Open Birthday Invitation">
+    <div class="welcome-card">
+      <div class="welcome-crown">👑</div>
+      <div class="welcome-kicker">You're Cordially Invited</div>
+      <h2>Dhaanvi Sri Bhavani's 1st Birthday</h2>
+      <p>Sunday, Dec 27, 2026 • 11:00 AM<br />LS Landmark, Malikipuram</p>
+      <button id="openInviteBtn" class="open-invite-btn" type="button">
+        ✨ Open Invitation
+      </button>
+    </div>
+  </div>
 
   <!-- Animated Sparkles & Confetti Canvas -->
   <canvas id="celebrationCanvas" aria-hidden="true"></canvas>
@@ -867,7 +979,7 @@
         </div>
       </div>
 
-      <!-- 3D Hero Portrait Frame (050A8143.jpg with Top Crest) -->
+      <!-- 3D Hero Portrait Frame (050A8143.jpg shifted up) -->
       <div class="card-3d-wrap">
         <div class="hero-royal-frame card-3d" data-tilt>
           <div class="glare"></div>
@@ -1084,7 +1196,6 @@
     let activeSlide = 0;
 
     galleryPhotos.forEach((item, idx) => {
-      // Slide
       const slide = document.createElement('div');
       slide.className = 'cf-slide';
       slide.innerHTML = `
@@ -1105,7 +1216,6 @@
       });
       stage.appendChild(slide);
 
-      // Dot
       const dot = document.createElement('button');
       dot.type = 'button';
       dot.className = 'cf-dot';
@@ -1174,7 +1284,6 @@
       }
     }, { passive: true });
 
-    // Auto-advance carousel gently when not interacting
     let autoSlideTimer = setInterval(() => goToSlide(activeSlide + 1), 4200);
     carouselShell.addEventListener('pointerdown', () => clearInterval(autoSlideTimer), { once: true });
 
@@ -1296,7 +1405,7 @@
     }
     animateParticles();
 
-    // 7. Automatic Background Music-Box Melody (Immediate + Scroll/Touch/Click Unlock)
+    // 7. Birthday Music-Box Melody + Welcome Overlay Reveal
     let audioCtx = null;
     let isPlaying = false;
     let noteIndex = 0;
@@ -1345,49 +1454,36 @@
       setTimeout(scheduleNextNote, dur + 70);
     }
 
-    // Create a silent HTMLAudioElement loop to help unlock mobile media sessions on scroll/touch
-    const silentUnlockAudio = new Audio('data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA');
-    silentUnlockAudio.loop = true;
-
-    async function initAutoMusic() {
+    function startMusic() {
       try {
-        silentUnlockAudio.play().catch(() => {});
         if (!audioCtx) {
           const AudioContextClass = window.AudioContext || window.webkitAudioContext;
           audioCtx = new AudioContextClass();
         }
         if (audioCtx.state === 'suspended') {
-          await audioCtx.resume();
+          audioCtx.resume();
         }
-        if (audioCtx.state === 'running' && !isPlaying) {
+        if (!isPlaying) {
           isPlaying = true;
           scheduleNextNote();
-          clearInterval(retryTimer);
-          unlockEvents.forEach(evt => {
-            window.removeEventListener(evt, initAutoMusic);
-            document.removeEventListener(evt, initAutoMusic);
-          });
         }
       } catch (err) {}
     }
 
-    const unlockEvents = ['pointerdown', 'pointermove', 'touchstart', 'touchmove', 'touchend', 'wheel', 'scroll', 'click', 'keydown'];
-    unlockEvents.forEach(evt => {
-      window.addEventListener(evt, initAutoMusic, { passive: true, capture: true });
-      document.addEventListener(evt, initAutoMusic, { passive: true, capture: true });
-    });
+    const welcomeOverlay = document.getElementById('welcomeOverlay');
+    function openInvitation() {
+      startMusic();
+      welcomeOverlay.classList.add('opened');
+      document.body.classList.remove('locked');
+      setTimeout(() => {
+        welcomeOverlay.style.display = 'none';
+      }, 650);
+    }
 
-    // Attempt immediately on load + periodic retry for desktop browsers with prior engagement
-    initAutoMusic();
-    window.addEventListener('DOMContentLoaded', initAutoMusic);
-    window.addEventListener('load', initAutoMusic);
-    const retryTimer = setInterval(() => {
-      if (isPlaying) {
-        clearInterval(retryTimer);
-      } else {
-        initAutoMusic();
-      }
-    }, 500);
+    welcomeOverlay.addEventListener('click', openInvitation, { once: true });
+    welcomeOverlay.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') openInvitation();
+    });
   </script>
 </body>
 </html>
